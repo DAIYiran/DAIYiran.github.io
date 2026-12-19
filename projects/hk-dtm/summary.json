@@ -1,0 +1,7 @@
+{
+  "points_used": 80,
+  "rmse_poly_m": 0.083,
+  "rmse_idw_m": 0.111,
+  "max_abs_poly_m": 0.312,
+  "max_abs_idw_m": 0.554
+}

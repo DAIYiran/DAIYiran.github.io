@@ -1,0 +1,49 @@
+table_name,n_rows
+hk_admin,18
+census,18
+facilities,774
+facility_district (view),774
+side,district_name
+facility_type,n
+Basketball Court,306
+Park,123
+Badminton Court,116
+Fitness Room,80
+Tennis Court,53
+Swimming Pool,46
+Sports Ground,25
+Country Park,25
+id,facility_type,name,nearest_district,dist_m
+657,Park,Tsing Bik Sitting-out Area,TUEN MUN,0
+673,Park,East Coast Park (Phase 1),EASTERN,11
+facility_type,name,csv_district,spatial_district
+Basketball Court,Victoria Park,WAN CHAI,EASTERN
+Park,East Coast Park (Phase 1),WAN CHAI,EASTERN
+Swimming Pool,Victoria Park Swimming Pool,WAN CHAI,EASTERN
+Tennis Court,Victoria Park,WAN CHAI,EASTERN
+name,district_name
+Lung Fu Shan Country Park,CENTRAL AND WESTERN
+Pok Fu Lam Country Park,CENTRAL AND WESTERN
+Tai Tam Country Park (Quarry Bay Ext.),EASTERN
+Lantau North (Extension) Country Park,ISLANDS
+Lantau North Country Park,ISLANDS
+Lantau South Country Park,ISLANDS
+Pat Sin Leng Country Park,NORTH
+Plover Cove (Extension) Country Park,NORTH
+Plover Cove Country Park,NORTH
+Robin's Nest Country Park,NORTH
+Clear Water Bay Country Park,SAI KUNG
+Kiu Tsui Country Park,SAI KUNG
+Ma On Shan Country Park,SAI KUNG
+Sai Kung East Country Park,SAI KUNG
+Kam Shan Country Park,SHA TIN
+Lion Rock Country Park,SHA TIN
+Shek O Country Park,SOUTHERN
+Tai Tam Country Park,SOUTHERN
+Sai Kung West Country Park,TAI PO
+Sai Kung West Country Park (Wan Tsai Ext.),TAI PO
+Shing Mun Country Park,TSUEN WAN
+Tai Lam Country Park,TUEN MUN
+Aberdeen Country Park,WAN CHAI
+Lam Tsuen Country Park,YUEN LONG
+Tai Mo Shan Country Park,YUEN LONG

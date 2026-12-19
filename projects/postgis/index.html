@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PostGIS Sports Facility Database — DAI Yiran</title>
+  <meta name="description" content="LSGI3245 PostGIS spatial database of 774 Hong Kong public sports facilities across 18 districts with schema constraints, spatial views, equity queries, and QA checks.">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span data-fact="name">DAI Yiran</span>
+      </a>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html#about">About</a></li>
+          <li><a class="nav-link is-active" href="../../index.html#projects">Projects</a></li>
+          <li><a class="nav-link" href="../../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../../index.html#experience">Experience</a></li>
+          <li><a class="nav-link" href="../../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-outline btn-sm" href="../../index.html#projects">← All Projects</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>PostGIS Sports Facility Database</span>
+        </nav>
+
+        <span class="project-category">GIS &amp; Mapping · LSGI3245 Final Project (5-Member Group · Member E)</span>
+        <h1 class="project-hero-title">PostGIS Sports Facility Database</h1>
+        <p class="project-hero-lead">
+          A reproducible PostgreSQL 18 + PostGIS 3.6 spatial database integrating <strong class="mono" data-fact="postgis_records">774</strong> Hong Kong public sports and recreation facilities across 8 categories, 18 district boundary polygons, and census demographics — complete with schema constraints, spatial join views, per-capita equity queries, and automated SQL QA checks.
+        </p>
+
+        <div class="notice-banner">
+          <strong>Team Role:</strong> 5-member university group project (LSGI3245). As <strong>Member E</strong>, I led dataset cleaning and deduplication (775 → 774 records), schema design and SQL implementation (<code>01_create_tables.sql</code> through <code>07_qa_checks.sql</code>), geometry validation (<code>ST_MakeValid</code>), and additional spatial equity queries.
+        </div>
+
+        <div class="project-meta-row">
+          <span class="tag-soft">PostgreSQL 18</span>
+          <span class="tag-soft">PostGIS 3.6</span>
+          <span class="tag-soft">SQL · Geodesic Geography</span>
+          <span class="tag-soft">EPSG:4326</span>
+          <span class="tag-soft">Data QA</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val" data-fact="postgis_records">774</div>
+            <div class="kpi-lbl">Verified Facility Records (8 Types)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">18</div>
+            <div class="kpi-lbl">HK Districts (ST_MakeValid Repaired)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">1,788 m</div>
+            <div class="kpi-lbl">Nearest Sports Ground to PolyU (Q1)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">5 types / 13</div>
+            <div class="kpi-lbl">Facilities Within 1 km of PolyU (Q2)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>1. Relational &amp; Spatial Schema (ER Structure)</h2>
+        <p class="prose-narrow">
+          All spatial layers share WGS 84 (<code>SRID 4326</code>) and cast to <code>geography</code> for metric distance queries.
+          Rather than trusting raw CSV district labels, facility-to-district membership is resolved dynamically by the <code>facility_district</code> view using <code>ST_Contains</code> (with nearest-polygon fallback for two coastal parks lying ≤11 m outside the shoreline boundary).
+        </p>
+
+        <div class="svg-frame" role="img" aria-label="PostGIS ER and spatial schema diagram for hk_sports">
+          <svg viewBox="0 0 980 285" width="980" height="285" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <marker id="pg-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#0d7490"/>
+              </marker>
+            </defs>
+
+            <!-- Table: census -->
+            <rect x="20" y="34" width="235" height="145" rx="8" fill="#ffffff" stroke="#0f2942" stroke-width="2"/>
+            <rect x="20" y="34" width="235" height="32" rx="8" fill="#0f2942"/>
+            <text x="137" y="55" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="13" font-weight="700">census (18 rows)</text>
+            <text x="34" y="88" fill="#0f2942" font-family="monospace" font-size="11.5" font-weight="700">PK/FK district_name TEXT</text>
+            <text x="34" y="112" fill="#4b5d70" font-family="monospace" font-size="11.5">population    INTEGER</text>
+            <text x="34" y="134" fill="#4b5d70" font-family="monospace" font-size="11.5">pct           NUMERIC</text>
+            <text x="34" y="162" fill="#0d7490" font-family="Inter, sans-serif" font-size="10.5">2016 By-census (7,335,384 land pop.)</text>
+
+            <!-- FK line census -> hk_admin -->
+            <line x1="255" y1="90" x2="345" y2="90" stroke="#0d7490" stroke-width="2.2" marker-end="url(#pg-arrow)"/>
+            <text x="300" y="80" text-anchor="middle" fill="#0f2942" font-family="monospace" font-size="10.5" font-weight="700">1:1 FK</text>
+
+            <!-- Table: hk_admin -->
+            <rect x="350" y="34" width="265" height="145" rx="8" fill="#ffffff" stroke="#0f2942" stroke-width="2"/>
+            <rect x="350" y="34" width="265" height="32" rx="8" fill="#0f2942"/>
+            <text x="482" y="55" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="13" font-weight="700">hk_admin (18 rows)</text>
+            <text x="364" y="88" fill="#0f2942" font-family="monospace" font-size="11.5" font-weight="700">PK district_name    TEXT</text>
+            <text x="364" y="112" fill="#4b5d70" font-family="monospace" font-size="11.5">district_name_tc   TEXT</text>
+            <text x="364" y="134" fill="#0d7490" font-family="monospace" font-size="11.5">geom  MultiPolygon(4326)</text>
+            <text x="364" y="162" fill="#6b7d90" font-family="Inter, sans-serif" font-size="10.5">GiST index · ST_MakeValid applied</text>
+
+            <!-- Spatial Join line facilities <-> hk_admin -->
+            <line x1="695" y1="90" x2="620" y2="90" stroke="#0d7490" stroke-width="2.2" stroke-dasharray="6,4" marker-end="url(#pg-arrow)"/>
+            <text x="658" y="79" text-anchor="middle" fill="#0d7490" font-family="monospace" font-size="10" font-weight="700">ST_Contains</text>
+
+            <!-- Table: facilities -->
+            <rect x="698" y="24" width="262" height="175" rx="8" fill="#ffffff" stroke="#0f2942" stroke-width="2"/>
+            <rect x="698" y="24" width="262" height="32" rx="8" fill="#0f2942"/>
+            <text x="829" y="45" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="13" font-weight="700">facilities (774 rows)</text>
+            <text x="712" y="78" fill="#0f2942" font-family="monospace" font-size="11.5" font-weight="700">PK id            SERIAL</text>
+            <text x="712" y="100" fill="#4b5d70" font-family="monospace" font-size="11.5">name             TEXT</text>
+            <text x="712" y="122" fill="#4b5d70" font-family="monospace" font-size="11.5">facility_type    CHECK(8)</text>
+            <text x="712" y="144" fill="#4b5d70" font-family="monospace" font-size="11.5">address          TEXT</text>
+            <text x="712" y="166" fill="#0d7490" font-family="monospace" font-size="11.5">geom  Point(4326)</text>
+            <text x="712" y="188" fill="#6b7d90" font-family="Inter, sans-serif" font-size="10.5">GiST index · 8 canonical facility types</text>
+
+            <!-- View: facility_district -->
+            <rect x="330" y="218" width="440" height="52" rx="8" fill="#e6f4f8" stroke="#0d7490" stroke-width="1.8"/>
+            <text x="550" y="240" text-anchor="middle" fill="#0f2942" font-family="monospace" font-size="12" font-weight="700">VIEW facility_district (774 rows)</text>
+            <text x="550" y="259" text-anchor="middle" fill="#4b5d70" font-family="Inter, sans-serif" font-size="10.8">Spatial join via ST_Contains + nearest-district fallback for shoreline POIs (≤ 11 m)</text>
+            <line x1="482" y1="179" x2="482" y2="214" stroke="#0d7490" stroke-width="1.8" stroke-dasharray="4,3" marker-end="url(#pg-arrow)"/>
+            <line x1="770" y1="199" x2="770" y2="214" stroke="#0d7490" stroke-width="1.8" stroke-dasharray="4,3"/>
+          </svg>
+        </div>
+
+        <figure class="figure-card">
+          <img src="../../img/postgis/schema_diagram.jpg" alt="Original pgAdmin / PostGIS schema diagram for hk_sports">
+          <figcaption>Exported database schema diagram from the LSGI3245 project package.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>2. Data Cleaning &amp; Automated QA Findings</h2>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Cleaning &amp; Deduplication</h3>
+            <ul class="detail-list">
+              <li>Removed duplicate <code>Wan Chai Gap Park</code> entry (Parks 124 → 123; total facilities 775 → <strong>774</strong>).</li>
+              <li>Corrected non-standard district names (<code>LEI YUE MUN → KWUN TONG</code>, <code>TSEUNG KWAN O → SAI KUNG</code>, <code>FANLING → NORTH</code>) and normalised <code>CENTRAL &amp; WESTERN</code> to <code>CENTRAL AND WESTERN</code>.</li>
+              <li>Repaired self-intersecting polygons (<code>ISLANDS</code>, <code>SHA TIN</code>) during import using <code>ST_MakeValid</code>.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Spatial QA Discrepancies Caught by <code>07_qa_checks.sql</code></h3>
+            <ul class="detail-list">
+              <li><strong>Shoreline Edge Cases (2 POIs):</strong> <em>Tsing Bik Sitting-out Area</em> (0 m) and <em>East Coast Park Phase 1</em> (11 m) sit on the coastline outside polygon boundaries and are assigned to their nearest district in the view.</li>
+              <li><strong>CSV vs. Spatial Mismatch (4 POIs):</strong> <em>Victoria Park</em> (basketball, tennis, swimming pool) and <em>East Coast Park</em> were labelled <code>WAN CHAI</code> in source CSVs but fall geometrically inside <code>EASTERN</code>; queries follow true spatial containment.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>3. Spatial Query Results &amp; Equity Charts</h2>
+        <div class="gallery-grid">
+          <figure class="figure-card">
+            <img src="../../img/postgis/chart_Q4.jpg" alt="Sports grounds per 100,000 residents across Hong Kong's 18 districts">
+            <figcaption>Q4: Per-capita sports grounds per 100k residents — Wan Chai leads (1.110), while Central &amp; Western and Yau Tsim Mong have 0.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/postgis/service_gap.jpg" alt="District service-gap analysis for public sports facilities">
+            <figcaption>Additional Q2: District service-gap assessment benchmarking facilities per 10k residents against the HK average (1.055 / 10k).</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/postgis/chart_facilities_per_10k.jpg" alt="Facilities per 10,000 population across Hong Kong 18 districts">
+            <figcaption>Total public facilities per 10k residents — Islands (2.105) and North (1.840) lead; Sha Tin (0.697) shows a 24-facility shortfall.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/postgis/q1_nearest.jpg" alt="Q1 PostGIS query output showing Perth Street Sports Ground at 1,788 m from PolyU">
+            <figcaption>Q1: Geodesic nearest sports ground to PolyU (22.3045°N, 114.1797°E) — Perth Street Sports Ground at 1,788 m.</figcaption>
+          </figure>
+        </div>
+
+        <h3 style="margin-top: 1.75rem;">District Service-Gap Table (Top 8 Underserved Districts from <code>Q2_service_gap.csv</code>)</h3>
+        <div class="table-wrap">
+          <table class="data-table" id="pgGapTable">
+            <thead>
+              <tr>
+                <th>District</th>
+                <th class="num">Population</th>
+                <th class="num">Facilities</th>
+                <th class="num">Per 10k</th>
+                <th class="num">% of HK Avg</th>
+                <th class="num">Shortfall</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="6">Loading <code>results/Q2_service_gap.csv</code>…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>4. SQL Scripts &amp; Build From Scratch</h2>
+        <div class="download-grid">
+          <a class="btn btn-primary" href="README.md" download>Build Guide (README.md)</a>
+          <a class="btn btn-outline" href="sql/01_create_tables.sql" download>01_create_tables.sql</a>
+          <a class="btn btn-outline" href="sql/02_import_data.sql" download>02_import_data.sql</a>
+          <a class="btn btn-outline" href="sql/07_qa_checks.sql" download>07_qa_checks.sql</a>
+          <a class="btn btn-outline" href="sql/Q2_service_gap.sql" download>Q2_service_gap.sql</a>
+        </div>
+        <pre><code>createdb hk_sports
+psql -d hk_sports -c "CREATE EXTENSION IF NOT EXISTS postgis;"
+shp2pgsql -s 4326 -I -W UTF-8 data/raw/postgis/hk_sports/shapefile/HKDistrict18.shp hk_admin_raw | psql -d hk_sports
+psql -d hk_sports -f projects/postgis/sql/01_create_tables.sql
+(cd data/raw/postgis/hk_sports/shared_data &amp;&amp; psql -d hk_sports -f ../../../../projects/postgis/sql/02_import_data.sql)
+psql -d hk_sports -f projects/postgis/sql/07_qa_checks.sql</code></pre>
+      </div>
+    </section>
+
+    <div class="container project-pager">
+      <a class="btn btn-outline" href="../insar/">← Previous: InSAR Ground Deformation</a>
+      <a class="btn btn-primary" href="../ocean-park/">Next: Ocean Park GIS Query System →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" data-fact="name">DAI Yiran</div>
+          <div class="footer-tagline">Field-ready surveyor. Data-driven mapper.</div>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../../index.html#about">About</a></li>
+          <li><a href="../../index.html#projects">Projects</a></li>
+          <li><a href="../../index.html#skills">Skills</a></li>
+          <li><a href="../../index.html#experience">Experience</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 <span data-fact="name">DAI Yiran</span></span>
+        <a href="../../index.html" style="color: rgba(255,255,255,0.75);">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/project.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (!window.PortfolioCSV) return;
+      window.PortfolioCSV.fetch("results/Q2_service_gap.csv").then(function (rows) {
+        var tbody = document.querySelector("#pgGapTable tbody");
+        if (!tbody || rows.length < 2) return;
+        tbody.innerHTML = "";
+        rows.slice(1, 9).forEach(function (c) {
+          var tr = document.createElement("tr");
+          var gap = c[6] === "t";
+          tr.innerHTML =
+            '<td><strong>' + c[0] + '</strong>' + (gap ? ' <span class="status-pill status-warn">Gap</span>' : '') + '</td>' +
+            '<td class="num">' + parseInt(c[1], 10).toLocaleString() + '</td>' +
+            '<td class="num">' + c[2] + '</td>' +
+            '<td class="num">' + c[3] + '</td>' +
+            '<td class="num">' + c[5] + '%</td>' +
+            '<td class="num">' + c[7] + '</td>';
+          tbody.appendChild(tr);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

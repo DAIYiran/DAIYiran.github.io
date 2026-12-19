@@ -3,341 +3,442 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Yiran DAI - Undergraduate student in Land Surveying & Geo-Informatics at PolyU, specializing in GIS, InSAR, and system dynamics">
-  <meta name="keywords" content="Yiran DAI, Land Surveying, Geo-Informatics, GIS, InSAR, PolyU, System Dynamics">
-  <meta name="author" content="Yiran DAI">
-  <title>Yiran DAI | Personal Website</title>
-  
-  <!-- Materialize CSS -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/css/materialize.min.css">
-  <!-- Font Awesome -->
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css">
-  <!-- Custom CSS -->
+  <title>DAI Yiran — Land Surveying &amp; Geospatial Portfolio</title>
+  <meta name="description" content="DAI Yiran — Spatial Data Science and Smart Cities student at The Hong Kong Polytechnic University. Land surveying fieldwork, terrain modelling, PostGIS and InSAR.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-  <!-- Navigation -->
-  <nav class="hide-on-large-only">
-    <ul class="side-nav fixed" id="slide-out">
-      <li class="logo">
-        <a href="#intro" aria-label="Navigate to the beginning of the page">
-          <img src="img/DAIYiran.jpg" class="circle profile-pic" alt="Yiran DAI Profile Picture">
-        </a>
-      </li>
-      <li><a href="#about"><span>About</span></a></li>
-      <li><a href="#experience"><span>Experience</span></a></li>
-      <li><a href="#projects"><span>Projects</span></a></li>
-      <li><a href="#skills"><span>Skills</span></a></li>
-      <li><a href="#education"><span>Education</span></a></li>
-      <li><a href="#contact"><span>Contact</span></a></li>
-      <li><a href="https://drive.google.com/file/d/1izTN2RvbPQbO6LM3sokJibu1B7JXvWIg/view?usp=sharing" target="_blank"><span>Resume</span></a></li>
-    </ul>
-  </nav>
-
-  <!-- Fixed Sidebar for Desktop -->
-  <ul class="side-nav fixed hide-on-med-and-down table-of-contents">
-    <li class="logo">
-      <a href="#intro" aria-label="Navigate to the beginning of the page">
-        <img src="img/DAIYiran.jpg" class="circle profile-pic" alt="Yiran DAI Profile Picture">
+  <!-- 4.1 Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="DAI Yiran home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span data-fact="name">DAI Yiran</span>
       </a>
-    </li>
-    <li><a href="#about"><span>About</span></a></li>
-    <li><a href="#experience"><span>Experience</span></a></li>
-    <li><a href="#projects"><span>Projects</span></a></li>
-    <li><a href="#skills"><span>Skills</span></a></li>
-    <li><a href="#education"><span>Education</span></a></li>
-    <li><a href="#contact"><span>Contact</span></a></li>
-    <li><a href="https://drive.google.com/file/d/1izTN2RvbPQbO6LM3sokJibu1B7JXvWIg/view?usp=sharing" target="_blank"><span>Resume</span></a></li>
-  </ul>
 
-  <!-- Main Content -->
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about">About</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#experience">Experience</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-primary btn-sm" href="#contact">Get in Touch</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
   <main>
-    
-    <!-- Intro Section -->
-    <section id="intro" class="section scrollspy">
-      <div class="overlay"></div>
-      <div class="container">
-        <h1>Hi, I'm <span class="teal">Yiran DAI</span></h1>
-        <h4>A <span class="underline" id="typed"></span></h4>
-        <p>Undergraduate student in Land Surveying & Geo-Informatics (PolyU), focused on GIS-based urban analysis, SAR/InSAR deformation monitoring, and system-level modelling for long-term environmental and urban dynamics.</p>
-        <div class="social mt-20">
-          <a href="https://www.linkedin.com/in/yiran-dai-b0a522336/" target="_blank" class="icon-btn" aria-label="LinkedIn">
-            <i class="fa fa-linkedin"></i>
-          </a>
-          <a href="https://github.com/DAIYiran" target="_blank" class="icon-btn" aria-label="GitHub">
-            <i class="fa fa-github"></i>
-          </a>
+    <!-- 4.2 Hero -->
+    <section class="hero" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-subtitle" data-fact="title">Spatial Data Science &amp; Smart Cities Student</div>
+          <h1 class="hero-title" data-fact="name">DAI Yiran</h1>
+          <p class="hero-desc">
+            A land surveying and geospatial student at <span data-fact="school">The Hong Kong Polytechnic University</span>.
+            I set out construction marks, run traverses and levelling, build terrain models, and automate survey computation with Python and SQL.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          </div>
+          <div class="hero-socials">
+            <a class="social-pill" id="heroGithub" href="https://github.com/DAIYiran" target="_blank" rel="noopener" aria-label="GitHub profile">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <a class="social-pill" id="heroLinkedin" href="#" target="_blank" rel="noopener" hidden aria-label="LinkedIn profile">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M4.98 3.5A2.48 2.48 0 1 1 5 8.46 2.48 2.48 0 0 1 4.98 3.5ZM3 9.75h4v11.25H3V9.75Zm7.25 0h3.83v1.54h.05c.53-1.01 1.84-2.08 3.79-2.08 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4V9.75Z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <a class="social-pill" id="heroEmail" href="mailto:yiran.dai@connect.polyu.hk" aria-label="Send email">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 6L2 7"></path>
+              </svg>
+              <span>Email</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img id="profilePhoto" src="img/profile.jpg" alt="Portrait of DAI Yiran" width="320" height="400">
+            <div class="portrait-fallback" id="profileFallback" hidden>
+              <div class="portrait-fallback-monogram">DY</div>
+              <div class="portrait-fallback-label">Land Surveying &amp; GIS</div>
+              <div class="portrait-fallback-coord">HK1980 · PolyU LSGI</div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="section scrollspy">
-      <div class="container">
-        <h3 class="teal-text">About</h3>
-        <p>I am an undergraduate student at <strong><a href="https://www.polyu.edu.hk/" target="_blank">The Hong Kong Polytechnic University</a></strong>, pursuing a BSc (Hons) in Land Surveying and Geo-Informatics.</p>
-        
-        <p>My academic interests lie at the intersection of <strong>geospatial data science</strong>, <strong>system dynamics</strong>, and <strong>environmental modelling</strong>. I am particularly drawn to understanding how spatial patterns, feedback structures, and long-term system behaviour shape urban and environmental outcomes.</p>
-        
-        <p>I have gained exposure to <strong>SAR/InSAR-based deformation monitoring</strong>, <strong>GIS spatial analysis</strong>, and <strong>system-level modelling</strong> through research experiences at MIT, Tsinghua University, and PolyU. These opportunities have deepened my understanding of how remote sensing, spatial analytics, and systems thinking can be integrated to address complex sustainability challenges.</p>
-        
-        <p>Beyond academics, I am committed to <strong>sustainability advocacy</strong> and <strong>interdisciplinary collaboration</strong>. I have participated in environmental forums, led student initiatives, and engaged in cross-cultural exchanges to promote sustainable development and innovative problem-solving.</p>
-        
-        <p>I am eager to continue exploring the intersection of <strong>geospatial technology</strong>, <strong>system dynamics</strong>, and <strong>sustainability science</strong>, with the goal of contributing to evidence-based solutions for urban and environmental resilience.</p>
+    <!-- 4.3 Stats -->
+    <section class="stats-band" aria-label="Quick profile highlights">
+      <div class="container stats-grid">
+        <div class="stats-items">
+          <div class="stat-item">
+            <div class="stat-value" data-fact="stats.year">Final Year Student</div>
+            <div class="stat-label" data-fact="years">2024 – 2027</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value" data-fact="stats.projects">9+ Projects</div>
+            <div class="stat-label">Fieldwork &amp; Geospatial</div>
+          </div>
+        </div>
+
+        <div class="stats-meta">
+          <div class="stats-school" data-fact="school">The Hong Kong Polytechnic University</div>
+          <div class="badge-row" id="statsBadges">
+            <span class="badge-dark">HKIS Member</span>
+            <span class="badge-dark">ISUI Member</span>
+          </div>
+        </div>
+
+        <div class="stats-cta">
+          <a class="btn btn-sm" href="#about">More About Me</a>
+        </div>
       </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="section scrollspy">
+    <!-- 4.4 About -->
+    <section class="section" id="about">
       <div class="container">
-        <h3 class="teal-text">Experience</h3>
-        
-        <!-- MIT Experience -->
-        <div class="card">
-          <div class="card-content">
-            <div class="role">Research Intern</div>
-            <div class="company">MIT Senseable City Lab</div>
-            <div class="duration">Jul 2024 - Aug 2024</div>
-            <ul>
-              <li>Conducted spatial analysis of urban mobility patterns using GIS and network analysis techniques</li>
-              <li>Developed data visualization dashboards to communicate research findings to stakeholders</li>
-              <li>Collaborated with international researchers on smart city and urban sensing projects</li>
-            </ul>
-          </div>
+        <div class="section-header">
+          <span class="eyebrow">About</span>
+          <h2 class="section-title">Professional Summary</h2>
         </div>
 
-        <!-- Tsinghua Experience -->
-        <div class="card">
-          <div class="card-content">
-            <div class="role">Research Assistant</div>
-            <div class="company">Tsinghua University - Department of Earth System Science</div>
-            <div class="duration">Jun 2024 - Aug 2024</div>
-            <ul>
-              <li>Processed SAR/InSAR data for ground deformation monitoring in urban areas</li>
-              <li>Applied time-series analysis techniques to detect subsidence patterns</li>
-              <li>Contributed to research on the integration of remote sensing and GIS for environmental monitoring</li>
-            </ul>
-          </div>
-        </div>
-
-        <!-- PolyU Experience -->
-        <div class="card">
-          <div class="card-content">
-            <div class="role">Student Research Assistant</div>
-            <div class="company">The Hong Kong Polytechnic University - Department of Land Surveying and Geo-Informatics</div>
-            <div class="duration">Sep 2023 - Present</div>
-            <ul>
-              <li>Assisted in GIS-based spatial analysis projects for urban planning applications</li>
-              <li>Developed system dynamics models to simulate long-term environmental scenarios</li>
-              <li>Supported data collection and processing for geospatial research initiatives</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section scrollspy">
-      <div class="container">
-        <h3 class="teal-text">Projects</h3>
-        
-        <!-- WHGS Competition -->
-        <div class="card">
-          <div class="card-content">
-            <div class="project-title">World Habitat and Green Space Competition (WHGS)</div>
-            <p class="project-description">
-              Participated in the WHGS competition, achieving <strong>Top 50</strong> globally. Developed a comprehensive proposal integrating GIS analysis, sustainable design principles, and environmental impact assessment for urban green space planning.
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>
+              I am a final-year student in PolyU's Spatial Data Science and Smart Cities scheme, an HKIS-accredited programme.
+              My fieldwork includes setting out construction marks to
+              <span class="mono">±<span data-fact="setting_out.tolerance_m" data-decimals="3">0.015</span> m</span>,
+              adjusting a closed traverse to better than <span class="mono" data-fact="traverse_ratio">1:7,500</span>
+              with <span class="mono" data-fact="detail_points">86</span> reduced detail points, and running a link traverse at
+              <span class="mono" data-fact="survey_camp.traverse_ratio">1:15,078</span>.
+              I have also built digital terrain models from Hong Kong's DTM and real survey points.
             </p>
-          </div>
-        </div>
-
-        <!-- Environmental Forum -->
-        <div class="card">
-          <div class="card-content">
-            <div class="project-title">Environmental Forum - Speaker</div>
-            <p class="project-description">
-              Delivered a presentation on the role of geospatial technology in addressing climate change and urban sustainability challenges. Engaged with students, researchers, and industry professionals to promote interdisciplinary dialogue.
+            <p>
+              During my InSAR internship I turned satellite radar data into ground-deformation maps for infrastructure monitoring.
+              I also co-founded PhotonSkin, a <span data-fact="award">Micro Fund 2026/27 Cohort 1 Semi-Final Winner</span> solar-film venture in the HKSTP Ideation Programme.
+              I speak Cantonese, Mandarin and English.
             </p>
-          </div>
-        </div>
 
+            <div class="about-metrics">
+              <div class="metric-chip">
+                <div class="metric-chip-val" data-fact="survey_camp.traverse_ratio">1:15,078</div>
+                <div class="metric-chip-lbl">Survey Camp Link Traverse</div>
+              </div>
+              <div class="metric-chip">
+                <div class="metric-chip-val">±<span data-fact="setting_out.tolerance_m" data-decimals="3">0.015</span> m</div>
+                <div class="metric-chip-lbl">Setting-out Check Tolerance</div>
+              </div>
+              <div class="metric-chip">
+                <div class="metric-chip-val"><span data-fact="detail_points">86</span> pts</div>
+                <div class="metric-chip-lbl">Tai Tong Detail Survey</div>
+              </div>
+              <div class="metric-chip">
+                <div class="metric-chip-val"><span data-fact="postgis_records">774</span> rows</div>
+                <div class="metric-chip-lbl">PostGIS Sports Facility DB</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="timeline-card" aria-label="Education">
+            <div class="timeline-card-title">Education Timeline</div>
+            <div class="timeline-item">
+              <span class="timeline-years" data-fact="years">2024 – 2027</span>
+              <h3 class="timeline-degree" data-fact="degree">
+                BSc (Hons) Scheme in Spatial Data Science and Smart Cities (Urban Informatics and Smart Cities)
+              </h3>
+              <p class="timeline-school" data-fact="school">The Hong Kong Polytechnic University</p>
+              <div class="timeline-badges" id="aboutBadges">
+                <span class="tag-soft">HKIS Member</span>
+                <span class="tag-soft">ISUI Member</span>
+              </div>
+            </div>
+          </aside>
+        </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section scrollspy">
+    <!-- 4.5 Projects -->
+    <section class="section section-alt" id="projects">
       <div class="container">
-        <h3 class="teal-text">Skills</h3>
-        <div class="row">
-          
-          <!-- GIS & Remote Sensing -->
-          <div class="col s12 m6 l4">
-            <div class="card">
-              <div class="card-content">
-                <div class="category">GIS & Remote Sensing</div>
-                <ul>
-                  <li>ArcGIS / QGIS</li>
-                  <li>SAR/InSAR Processing</li>
-                  <li>Spatial Analysis</li>
-                  <li>Geospatial Data Visualization</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+        <div class="section-header">
+          <span class="eyebrow">Featured Projects</span>
+          <h2 class="section-title">Surveying Precision, Spatial Insight</h2>
+          <p class="section-lead">
+            Field surveys, terrain models and spatial databases, from total-station work on site to code that checks the numbers.
+          </p>
+        </div>
 
-          <!-- System Dynamics & Modelling -->
-          <div class="col s12 m6 l4">
-            <div class="card">
-              <div class="card-content">
-                <div class="category">System Dynamics & Modelling</div>
-                <ul>
-                  <li>System Thinking</li>
-                  <li>Causal Loop Diagrams</li>
-                  <li>Stock-Flow Modelling</li>
-                  <li>Scenario Analysis</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" type="button" data-filter="All">All Projects</button>
+          <button class="filter-btn" type="button" data-filter="Land Surveying">Land Surveying</button>
+          <button class="filter-btn" type="button" data-filter="GIS & Mapping">GIS &amp; Mapping</button>
+          <button class="filter-btn" type="button" data-filter="3D & Terrain">3D &amp; Terrain</button>
+          <button class="filter-btn" type="button" data-filter="Remote Sensing">Remote Sensing</button>
+        </div>
 
-          <!-- Programming & Data Science -->
-          <div class="col s12 m6 l4">
-            <div class="card">
-              <div class="card-content">
-                <div class="category">Programming & Data Science</div>
-                <ul>
-                  <li>Python (NumPy, Pandas, Matplotlib)</li>
-                  <li>R (Statistical Analysis)</li>
-                  <li>SQL (Database Management)</li>
-                  <li>Data Visualization (Tableau, Power BI)</li>
-                </ul>
-              </div>
-            </div>
-          </div>
+        <div class="projects-grid" id="projectsGrid" aria-live="polite">
+          <!-- Populated dynamically from data/projects.json (ready: true only) -->
+        </div>
 
-          <!-- Sustainability & Environmental Science -->
-          <div class="col s12 m6 l4">
-            <div class="card">
-              <div class="card-content">
-                <div class="category">Sustainability & Environmental Science</div>
-                <ul>
-                  <li>Environmental Impact Assessment</li>
-                  <li>Climate Change Adaptation</li>
-                  <li>Urban Sustainability Planning</li>
-                  <li>Green Infrastructure Design</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
-          <!-- Communication & Leadership -->
-          <div class="col s12 m6 l4">
-            <div class="card">
-              <div class="card-content">
-                <div class="category">Communication & Leadership</div>
-                <ul>
-                  <li>Public Speaking</li>
-                  <li>Research Presentation</li>
-                  <li>Team Collaboration</li>
-                  <li>Project Management</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-
+        <div class="projects-footer">
+          <button class="btn btn-outline" type="button" id="viewAllProjectsBtn">View All Projects</button>
         </div>
       </div>
     </section>
 
-    <!-- Education Section -->
-    <section id="education" class="section scrollspy">
+    <!-- 4.6 Skills & Competencies -->
+    <section class="section" id="skills">
       <div class="container">
-        <h3 class="teal-text">Education</h3>
-        <div class="card">
-          <div class="card-content">
-            <div class="education-entry">
-              <h5>The Hong Kong Polytechnic University</h5>
-              <p class="degree">BSc (Hons) in Land Surveying and Geo-Informatics</p>
-              <p class="date">Current</p>
-            </div>
+        <div class="section-header">
+          <span class="eyebrow">Technical Expertise</span>
+          <h2 class="section-title">Skills &amp; Competencies</h2>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="skill-card">
+            <h3 class="skill-card-title"><span class="skill-card-dot"></span>Geomatics Skills</h3>
+            <ul class="skill-list">
+              <li class="skill-pill">Total Station &amp; Levelling</li>
+              <li class="skill-pill">GNSS</li>
+              <li class="skill-pill">Setting-out</li>
+              <li class="skill-pill">GPR</li>
+              <li class="skill-pill">Terrain Modelling (DTM/TIN)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-card-title"><span class="skill-card-dot"></span>Software &amp; Programming</h3>
+            <ul class="skill-list">
+              <li class="skill-pill">Python</li>
+              <li class="skill-pill">Java</li>
+              <li class="skill-pill">MATLAB</li>
+              <li class="skill-pill">SQL / PostGIS</li>
+              <li class="skill-pill">ArcGIS Pro</li>
+              <li class="skill-pill">AutoCAD</li>
+              <li class="skill-pill">MicroStation</li>
+              <li class="skill-pill">Revit</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-card-title"><span class="skill-card-dot"></span>Soft Skills</h3>
+            <ul class="skill-list">
+              <li class="skill-pill">Leadership</li>
+              <li class="skill-pill">Public Presentation</li>
+              <li class="skill-pill">Teamwork</li>
+              <li class="skill-pill">Problem-solving</li>
+              <li class="skill-pill">Data Quality Checking</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-card-title"><span class="skill-card-dot"></span>Languages</h3>
+            <ul class="skill-list">
+              <li class="skill-pill">Cantonese (fluent)</li>
+              <li class="skill-pill">Mandarin (native)</li>
+              <li class="skill-pill">English (fluent)</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <h3 class="skill-card-title"><span class="skill-card-dot"></span>Education</h3>
+            <p class="skill-edu-text">
+              <strong data-fact="school">The Hong Kong Polytechnic University</strong>
+              BSc (Hons), <span data-fact="years">2024 – 2027</span>
+            </p>
+          </article>
+
+          <article class="skill-card" id="hobbiesCard" hidden>
+            <h3 class="skill-card-title"><span class="skill-card-dot"></span>Hobbies &amp; Interests</h3>
+            <ul class="skill-list" id="hobbiesList"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4.7 Experience & Leadership -->
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Work &amp; Volunteering</span>
+          <h2 class="section-title">Experience &amp; Leadership</h2>
+        </div>
+
+        <div class="exp-grid">
+          <div>
+            <h3 class="exp-col-title">Work Experience &amp; Apprenticeships</h3>
+            <ul class="exp-list">
+              <li class="exp-card">
+                <div class="exp-role">InSAR Infrastructure Monitoring Intern</div>
+                <div class="exp-org">Beijing Vastitude Technology</div>
+                <span class="exp-loc">Beijing</span>
+              </li>
+              <li class="exp-card">
+                <div class="exp-role">Smart City Index Research (supervised by Prof. Shi Wenzhong)</div>
+                <div class="exp-org">PolyU</div>
+                <span class="exp-loc">Hong Kong</span>
+              </li>
+              <li class="exp-card">
+                <div class="exp-role">Research Intern</div>
+                <div class="exp-org">SJTU-SPIC Smart Energy Innovation Institute</div>
+                <span class="exp-loc">Shanghai</span>
+              </li>
+              <li class="exp-card">
+                <div class="exp-role">Team Member</div>
+                <div class="exp-org">PhotonSkin (HKSTP Ideation Programme)</div>
+                <span class="exp-loc">Hong Kong</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="exp-col-title">Leadership &amp; Volunteering</h3>
+            <ul class="exp-list">
+              <li class="exp-card">
+                <div class="exp-role">President</div>
+                <div class="exp-org">Exploring Hong Kong Community (EHKC), PolyU</div>
+                <span class="exp-loc">Hong Kong</span>
+              </li>
+              <li class="exp-card">
+                <div class="exp-role">Lead, Henan &amp; Hebei Alumni Groups</div>
+                <div class="exp-org">PolyU Mainland Students' Union</div>
+                <span class="exp-loc">Hong Kong</span>
+              </li>
+              <li class="exp-card">
+                <div class="exp-role" data-fact="award">Micro Fund 2026/27 Cohort 1 Semi-Final Winner</div>
+                <div class="exp-org">PhotonSkin</div>
+                <span class="exp-loc">Award</span>
+              </li>
+              <li class="exp-card">
+                <div class="exp-role">Global Top 50 Teams</div>
+                <div class="exp-org">WGHS 2022 (hosted by the University of Pennsylvania)</div>
+                <span class="exp-loc">Global</span>
+              </li>
+            </ul>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="section scrollspy">
+    <!-- 4.8 Contact -->
+    <section class="section" id="contact">
       <div class="container">
-        <h3>Contact</h3>
-        <p>Feel free to reach out to me for collaboration, research opportunities, or just to connect!</p>
-        
-        <div class="contact-item">
-          <i class="fa fa-envelope"></i>
-          <a href="mailto:yiran.dai@connect.polyu.hk">yiran.dai@connect.polyu.hk</a>
+        <div class="section-header">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-lead">
+            Open to 2027 summer land surveying and geospatial internships with contractors and surveying consultancies in Hong Kong.
+          </p>
         </div>
-        
-        <div class="contact-item">
-          <i class="fa fa-phone"></i>
-          <span>+852 XXXX XXXX</span>
-        </div>
-        
-        <div class="contact-item">
-          <i class="fa fa-linkedin"></i>
-          <a href="https://www.linkedin.com/in/yiran-dai-b0a522336/" target="_blank">LinkedIn Profile</a>
-        </div>
-        
-        <div class="contact-item">
-          <i class="fa fa-github"></i>
-          <a href="https://github.com/DAIYiran" target="_blank">GitHub Profile</a>
-        </div>
-        
-        <div class="mt-20">
-          <a href="https://drive.google.com/file/d/1izTN2RvbPQbO6LM3sokJibu1B7JXvWIg/view?usp=sharing" target="_blank" class="waves-effect waves-light btn contactme">Download Resume</a>
+
+        <div class="contact-grid">
+          <a class="contact-card" id="contactEmailLink" href="mailto:yiran.dai@connect.polyu.hk">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-10 6L2 7"></path>
+              </svg>
+            </span>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value" data-fact="email">yiran.dai@connect.polyu.hk</div>
+            </div>
+          </a>
+
+          <div class="contact-card">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </span>
+            <div>
+              <div class="contact-label">Location</div>
+              <div class="contact-value">Hong Kong</div>
+            </div>
+          </div>
+
+          <a class="contact-card" id="contactGithubLink" href="https://github.com/DAIYiran" target="_blank" rel="noopener">
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+              </svg>
+            </span>
+            <div>
+              <div class="contact-label">GitHub</div>
+              <div class="contact-value">github.com/DAIYiran</div>
+            </div>
+          </a>
+
+          <a class="contact-card" id="contactLinkedinLink" href="#" target="_blank" rel="noopener" hidden>
+            <span class="contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M4.98 3.5A2.48 2.48 0 1 1 5 8.46 2.48 2.48 0 0 1 4.98 3.5ZM3 9.75h4v11.25H3V9.75Zm7.25 0h3.83v1.54h.05c.53-1.01 1.84-2.08 3.79-2.08 4.05 0 4.8 2.67 4.8 6.13V21h-4v-5.02c0-1.2-.02-2.74-1.67-2.74-1.67 0-1.93 1.3-1.93 2.65V21h-4V9.75Z"/>
+              </svg>
+            </span>
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-value">Connect on LinkedIn</div>
+            </div>
+          </a>
         </div>
       </div>
     </section>
-
   </main>
 
-  <!-- Footer -->
-  <footer>
+  <!-- 4.9 Footer -->
+  <footer class="site-footer">
     <div class="container">
-      <p>&copy; 2026 Yiran DAI. All rights reserved. | Built with <a href="https://materializecss.com/" target="_blank">Materialize</a></p>
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" data-fact="name">DAI Yiran</div>
+          <div class="footer-tagline">Field-ready surveyor. Data-driven mapper.</div>
+        </div>
+        <ul class="footer-links" aria-label="Quick links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 <span data-fact="name">DAI Yiran</span></span>
+        <span>Static HTML · CSS · Vanilla JS</span>
+      </div>
     </div>
   </footer>
 
-  <!-- jQuery -->
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
-  <!-- Materialize JS -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/js/materialize.min.js"></script>
-  <!-- Typed.js -->
-  <script src="vendor/typed.js/typed.min.js"></script>
-  
-  <!-- Custom JS -->
-  <script>
-    // Initialize Materialize components
-    $(document).ready(function(){
-      $('.scrollspy').scrollSpy();
-      $('.button-collapse').sideNav();
-      
-      // Typed.js animation
-      var typed = new Typed('#typed', {
-        strings: [
-          'InSAR Learner',
-          'GIS Enthusiast',
-          'System Modeller',
-          'Data Analyst',
-          'Sustainability Advocate'
-        ],
-        typeSpeed: 50,
-        backSpeed: 30,
-        backDelay: 2000,
-        loop: true
-      });
-    });
-  </script>
-
+  <script src="js/main.js" defer></script>
 </body>
 </html>

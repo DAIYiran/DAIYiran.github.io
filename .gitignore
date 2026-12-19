@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.pyc
+**/target/
+**/.idea/
+*.iml
+
+# Internal workflow notes (keep local only)
+三体任务包.md
+素材清单.md
+
+# FYP data paused pending supervisor written consent (ready: false)
+data/raw/fyp-siting/
+img/fyp-siting.jpg

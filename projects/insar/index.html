@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InSAR Ground Deformation — DAI Yiran</title>
+  <meta name="description" content="Public Sentinel-1A InSAR land subsidence mapping in California's Tulare Basin peaking at −224 mm/yr, paired with infrastructure monitoring internship background.">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span data-fact="name">DAI Yiran</span>
+      </a>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html#about">About</a></li>
+          <li><a class="nav-link is-active" href="../../index.html#projects">Projects</a></li>
+          <li><a class="nav-link" href="../../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../../index.html#experience">Experience</a></li>
+          <li><a class="nav-link" href="../../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-outline btn-sm" href="../../index.html#projects">← All Projects</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>InSAR Ground Deformation</span>
+        </nav>
+
+        <span class="project-category">Remote Sensing · Public Sentinel-1A Open Data Case</span>
+        <h1 class="project-hero-title">InSAR Ground Deformation</h1>
+        <p class="project-hero-lead">
+          Reproducible Python pipeline for mapping satellite-derived ground subsidence from public Sentinel-1A InSAR vertical displacement rasters over California's Tulare Basin (June 2015 – April 2026), reaching a peak annualized rate of
+          <strong class="mono"><span data-fact="insar_public_max_mm_yr">−224</span> mm/yr</strong>.
+        </p>
+
+        <div class="notice-banner">
+          <strong>Public Open Data Only:</strong> All imagery, statistics, and source code on this page use strictly public open data from the California Department of Water Resources (DWR) / TRE ALTAMIRA. No proprietary internship datasets, client names, or internal screenshots are included.
+        </div>
+
+        <div class="project-meta-row">
+          <span class="tag-soft">Sentinel-1A InSAR</span>
+          <span class="tag-soft">Rasterio</span>
+          <span class="tag-soft">Python</span>
+          <span class="tag-soft">Subsidence Mapping</span>
+          <span class="tag-soft">EPSG:4326</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val"><span data-fact="insar_public_max_mm_yr">−224</span> mm/yr</div>
+            <div class="kpi-lbl">Peak Annualized Subsidence Rate</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">−2.41 m</div>
+            <div class="kpi-lbl">Max Cumulative Subsidence (10.80 yr)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">−28 mm/yr</div>
+            <div class="kpi-lbl">Mean Vertical Velocity (Basin-Wide)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">894,239</div>
+            <div class="kpi-lbl">Valid Pixels (~100 m Resolution)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>1. Tulare Basin Subsidence Velocity Map</h2>
+        <p class="prose-narrow">
+          The pipeline reads the cumulative vertical displacement GeoTIFF (<code>1,330 × 1,320</code> pixels in EPSG:4326), masks nodata cells, converts feet to metres (<code>× 0.3048</code>) and millimetres per year across the <strong>10.80-year</strong> epoch (June 2015 – April 2026), and plots a zero-centred diverging <code>RdBu</code> velocity map (red = subsidence, blue = uplift).
+        </p>
+
+        <figure class="figure-card">
+          <img src="../../img/insar/subsidence_map.jpg" alt="Annualized Sentinel-1A InSAR vertical velocity map of California's Tulare Basin showing subsidence up to -224 mm/yr">
+          <figcaption>
+            Annualized vertical ground velocity (mm/yr) in the Tulare Basin around Corcoran, California (June 2015 – April 2026). Linear diverging colour scale centred at 0 mm/yr; negative values denote downward subsidence. Data: California DWR / TRE ALTAMIRA.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>2. Raster Summary Statistics</h2>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th class="num">Value</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Study Period</strong></td>
+                <td class="num">10.80 yr</td>
+                <td>June 2015 – April 2026 (Sentinel-1A)</td>
+              </tr>
+              <tr>
+                <td><strong>Raster Dimensions &amp; CRS</strong></td>
+                <td class="num">1,330 × 1,320</td>
+                <td>EPSG:4326 (~100 m spatial resolution)</td>
+              </tr>
+              <tr>
+                <td><strong>Valid Pixels</strong></td>
+                <td class="num">894,239</td>
+                <td>Out of 1,755,600 total raster cells</td>
+              </tr>
+              <tr>
+                <td><strong>Maximum Cumulative Subsidence</strong></td>
+                <td class="num">−2.41 m</td>
+                <td>−7.92 ft downward over 10.80 years</td>
+              </tr>
+              <tr>
+                <td><strong>Peak Annualized Velocity</strong></td>
+                <td class="num"><strong data-fact="insar_public_max_mm_yr">−224</strong> mm/yr</td>
+                <td>Exact min: −223.56 mm/yr (single pixel peak)</td>
+              </tr>
+              <tr>
+                <td><strong>Mean Vertical Velocity</strong></td>
+                <td class="num">−28.4 mm/yr</td>
+                <td>Mean across all 894,239 valid pixels</td>
+              </tr>
+              <tr>
+                <td><strong>Maximum Uplift</strong></td>
+                <td class="num">+10.1 mm/yr</td>
+                <td>+0.11 m cumulative upward motion</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>3. Related Industry Experience (InSAR Internship)</h2>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Beijing Vastitude Technology Co., Ltd.</h3>
+            <p class="prose-narrow">
+              <strong>Role:</strong> InSAR Infrastructure Monitoring Intern (Beijing, Summer 2026).
+            </p>
+            <ul class="detail-list">
+              <li>Processed synthetic aperture radar (SAR) imagery using <strong>eSAT</strong> and <strong>Larkview</strong> to generate surface deformation maps for civil infrastructure monitoring.</li>
+              <li>Translated radar deformation products into technical briefings for engineering stakeholders during Hong Kong roadshows and showroom demonstrations.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Open Data Provenance &amp; Reproducibility</h3>
+            <p class="prose-narrow">
+              The 6.6 MB GeoTIFF sample (<code>central_valley_tulare_2015_2026.tif</code>) is excluded from Git to keep the portfolio repository lightweight; download it from the
+              <a href="https://data.cnra.ca.gov/dataset/tre-altamira-insar-subsidence" target="_blank" rel="noopener">California Natural Resources Agency Open Data Portal</a>
+              and run the bundled Python scripts locally.
+            </p>
+            <div class="download-grid">
+              <a class="btn btn-primary btn-sm" href="../../data/raw/insar/run.py" download>run.py</a>
+              <a class="btn btn-outline btn-sm" href="../../data/raw/insar/src/load_data.py" download>load_data.py</a>
+              <a class="btn btn-outline btn-sm" href="../../data/raw/insar/src/plot_map.py" download>plot_map.py</a>
+              <a class="btn btn-outline btn-sm" href="../../data/raw/insar/summary.json" download>summary.json</a>
+            </div>
+          </div>
+        </div>
+
+        <pre><code>pip install -r data/raw/insar/requirements.txt
+python3 data/raw/insar/run.py --input path/to/central_valley_tulare_2015_2026.tif --output-dir output/</code></pre>
+      </div>
+    </section>
+
+    <div class="container project-pager">
+      <a class="btn btn-outline" href="../north-point/">← Previous: Burst-Main Response Workflow</a>
+      <a class="btn btn-primary" href="../postgis/">Next: PostGIS Sports Facility Database →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" data-fact="name">DAI Yiran</div>
+          <div class="footer-tagline">Field-ready surveyor. Data-driven mapper.</div>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../../index.html#about">About</a></li>
+          <li><a href="../../index.html#projects">Projects</a></li>
+          <li><a href="../../index.html#skills">Skills</a></li>
+          <li><a href="../../index.html#experience">Experience</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 <span data-fact="name">DAI Yiran</span></span>
+        <a href="../../index.html" style="color: rgba(255,255,255,0.75);">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/project.js" defer></script>
+</body>
+</html>

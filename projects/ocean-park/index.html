@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ocean Park GIS Query System — DAI Yiran</title>
+  <meta name="description" content="Java Swing desktop GIS application for Ocean Park Hong Kong supporting nearest, top-N, buffer, and zone-based spatial queries on field-collected POIs.">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span data-fact="name">DAI Yiran</span>
+      </a>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html#about">About</a></li>
+          <li><a class="nav-link is-active" href="../../index.html#projects">Projects</a></li>
+          <li><a class="nav-link" href="../../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../../index.html#experience">Experience</a></li>
+          <li><a class="nav-link" href="../../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-outline btn-sm" href="../../index.html#projects">← All Projects</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>Ocean Park GIS Query System</span>
+        </nav>
+
+        <span class="project-category">GIS &amp; Mapping · Geomatics Algorithms &amp; Programming (4-Member Group, Apr 2026)</span>
+        <h1 class="project-hero-title">Ocean Park GIS Query System</h1>
+        <p class="project-hero-lead">
+          A desktop GIS spatial query application built in <strong>Java (Maven + Swing GUI)</strong> for Ocean Park Hong Kong (91.5 ha across Waterfront and Summit zones).
+          Supports interactive click-to-query map interaction for <strong>Nearest</strong>, <strong>Top-N</strong>, <strong>Buffer</strong>, and <strong>Zone-based</strong> facility searches on OSM and field-collected POIs.
+        </p>
+
+        <div class="project-meta-row">
+          <span class="tag-soft">Java · Maven</span>
+          <span class="tag-soft">Swing GUI</span>
+          <span class="tag-soft">Spatial Query (O(n))</span>
+          <span class="tag-soft">Field POI + OSM</span>
+          <span class="tag-soft">4-Member Group Project</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val">4 Modes</div>
+            <div class="kpi-lbl">Nearest · Top-N · Buffer · Zone</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">34 POIs</div>
+            <div class="kpi-lbl">18 Waterfront + 16 Summit Records</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">3 Layers</div>
+            <div class="kpi-lbl">Data · Logic (SpatialQuery) · Swing UI</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">Java 17+</div>
+            <div class="kpi-lbl">Clean Maven Build · Zero Secrets</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>1. Three-Layer Object-Oriented Architecture</h2>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Decoupled Java Modules</h3>
+            <ul class="detail-list">
+              <li><strong>Data Layer (<code>data/CSVLoader.java</code>):</strong> Parses Waterfront and Summit CSVs, normalises integer coordinates (<code>÷ 10⁷</code> where needed) and category labels, and instantiates typed <code>model/POI</code> objects.</li>
+              <li><strong>Logic Layer (<code>query/SpatialQuery.java</code>):</strong> Implements planar Euclidean distance computation and <code>nearest()</code>, <code>topN()</code>, and <code>buffer()</code> queries with optional facility-type filtering.</li>
+              <li><strong>UI Layer (<code>ui/MainFrame.java</code>, <code>map/MapPanel.java</code>):</strong> Renders calibrated zone basemaps, colour-coded POI markers (Blue: Restaurants, Green: Shops, Purple: Toilets), and captures map clicks into WGS 84 lon/lat coordinates.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Core Spatial Query Logic</h3>
+            <pre><code>public static POI nearest(List&lt;POI&gt; pois, double lon, double lat, String type) {
+  return pois.stream()
+    .filter(p -&gt; type == null || type.isEmpty() || p.type.equalsIgnoreCase(type))
+    .min(Comparator.comparingDouble(p -&gt; distance(p, lon, lat)))
+    .orElse(null);
+}</code></pre>
+            <p class="prose-narrow" style="font-size: 0.88rem;">
+              At park scale (~1.3 km across), planar Euclidean distance achieves fast <code>O(n)</code> response with negligible curvature error; future upgrades noted in the presentation include walking-network routing and R-tree indexing.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>2. Four Spatial Query Modes on Real Park POIs</h2>
+        <p class="prose-narrow">
+          Visual outputs reproduced directly from the project's <code>FinalWaterfront.csv</code> (18 POIs), <code>FinalSummit.csv</code> (16 POIs), calibrated basemaps, and exact <code>SpatialQuery.java</code> Euclidean logic. Click any figure to zoom.
+        </p>
+
+        <div class="gallery-grid">
+          <figure class="figure-card">
+            <img src="../../img/ocean-park/query_nearest.jpg" alt="Nearest facility query on Summit zone basemap">
+            <figcaption><strong>1. Nearest Query (Summit):</strong> Finds the single closest toilet from a clicked user location (yellow star), highlighting the match in red.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/ocean-park/query_topn.jpg" alt="Top-3 restaurants query on Waterfront zone basemap">
+            <figcaption><strong>2. Top-N Query (Waterfront):</strong> Ranks and highlights the 3 closest restaurants sorted by Euclidean distance.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/ocean-park/query_buffer.jpg" alt="Buffer range query on Waterfront zone basemap">
+            <figcaption><strong>3. Buffer / Range Query (Waterfront):</strong> Returns all facilities falling inside a user-defined search radius around the clicked location.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/ocean-park/query_zone.jpg" alt="Zone-based shop filter on Summit zone basemap">
+            <figcaption><strong>4. Zone-Based Filtering (Summit):</strong> Isolates shop facilities exclusively within the Summit zone dataset.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>3. Source Code, Presentation &amp; Run Steps</h2>
+        <div class="download-grid">
+          <a class="btn btn-primary" href="../../data/raw/ocean-park/ocean_park_presentation.pdf" target="_blank" rel="noopener">Open Project Presentation (.pdf)</a>
+          <a class="btn btn-outline" href="README.md" download>README.md</a>
+          <a class="btn btn-outline" href="../../data/raw/ocean-park/ocean-park-map/src/main/java/query/SpatialQuery.java" download>SpatialQuery.java</a>
+          <a class="btn btn-outline" href="../../data/raw/ocean-park/ocean-park-map/src/main/java/model/POI.java" download>POI.java</a>
+          <a class="btn btn-outline" href="../../data/raw/ocean-park/ocean-park-map/pom.xml" download>pom.xml</a>
+        </div>
+        <pre><code>cd data/raw/ocean-park/ocean-park-map
+mvn -q compile
+mvn exec:java -Dexec.mainClass="Main"</code></pre>
+      </div>
+    </section>
+
+    <div class="container project-pager">
+      <a class="btn btn-outline" href="../postgis/">← Previous: PostGIS Sports Facility Database</a>
+      <a class="btn btn-primary" href="../sri-lanka/">Next: Sri Lanka Historical Mapping →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" data-fact="name">DAI Yiran</div>
+          <div class="footer-tagline">Field-ready surveyor. Data-driven mapper.</div>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../../index.html#about">About</a></li>
+          <li><a href="../../index.html#projects">Projects</a></li>
+          <li><a href="../../index.html#skills">Skills</a></li>
+          <li><a href="../../index.html#experience">Experience</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 <span data-fact="name">DAI Yiran</span></span>
+        <a href="../../index.html" style="color: rgba(255,255,255,0.75);">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/project.js" defer></script>
+</body>
+</html>

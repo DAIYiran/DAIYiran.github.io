@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Least-squares Network Adjustment — DAI Yiran</title>
+  <meta name="description" content="Parametric least-squares adjustment of a horizontal control network in MATLAB: design matrix, variance factor test, data snooping, and 98% point and relative error ellipses.">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span data-fact="name">DAI Yiran</span>
+      </a>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html#about">About</a></li>
+          <li><a class="nav-link is-active" href="../../index.html#projects">Projects</a></li>
+          <li><a class="nav-link" href="../../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../../index.html#experience">Experience</a></li>
+          <li><a class="nav-link" href="../../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-outline btn-sm" href="../../index.html#projects">← All Projects</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>Least-squares Network Adjustment</span>
+        </nav>
+
+        <span class="project-category">Land Surveying · Individual Assignment</span>
+        <h1 class="project-hero-title">Least-squares Network Adjustment</h1>
+        <p class="project-hero-lead">
+          Parametric least-squares adjustment of a 4-station horizontal control network in MATLAB from combined EDM distance, azimuth, and horizontal angle observations — complete with global variance-factor testing, Baarda data snooping, and 98% point and relative error ellipses.
+        </p>
+
+        <div class="project-meta-row">
+          <span class="tag-soft">Least Squares</span>
+          <span class="tag-soft">Error Ellipses (98%)</span>
+          <span class="tag-soft">Variance Factor Test</span>
+          <span class="tag-soft">MATLAB</span>
+          <span class="tag-soft">Individual Work</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val">4 iters</div>
+            <div class="kpi-lbl">Convergence (max |δ| &lt; 10⁻⁶ m)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">σ̂₀² = 2.238</div>
+            <div class="kpi-lbl">99% Chi-Square Test PASS (f = 5)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">1.7796</div>
+            <div class="kpi-lbl">Max |Std. Residual| (&lt; 2.5758)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">8.3–22.5 mm</div>
+            <div class="kpi-lbl">98% Semi-Major Axes (Stations 2–4)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>1. Observations &amp; Parametric Adjustment Model</h2>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Network Geometry &amp; Observations</h3>
+            <ul class="detail-list">
+              <li><strong>Fixed Control Station:</strong> Station 1 at <span class="mono">(X₁, Y₁) = (5126.025, 1201.875) m</span>.</li>
+              <li><strong>Unknown Parameters (u = 6):</strong> Coordinate corrections <span class="mono">δ = [δX₂, δY₂, δX₃, δY₃, δX₄, δY₄]ᵀ</span> from initial approximations <span class="mono">(5310, 1430)</span>, <span class="mono">(5700, 1190)</span>, and <span class="mono">(5280, 1030)</span>.</li>
+              <li><strong>Observations (Part 3, n = 11):</strong> 6 EDM distances, 1 fixed azimuth, and 4 horizontal angles yielding <span class="mono">f = n − u = 5</span> degrees of freedom.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Mathematical Formulation</h3>
+            <p class="prose-narrow">Linearised observation model and weighted normal equations:</p>
+            <pre><code>v = A·δ + w
+P = C_l⁻¹
+N = Aᵀ·P·A,   u = Aᵀ·P·w
+δ = −N⁻¹·u
+C_x̂ = σ̂₀² · (Aᵀ·P·A)⁻¹</code></pre>
+            <p class="prose-narrow" style="font-size: 0.88rem;">
+              Iterative updates terminate when <span class="mono">max |δ| &lt; 1.0 × 10⁻⁶ m</span> (achieved at iteration 4 with final corrections on the order of <span class="mono">10⁻¹¹ m</span>).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>2. Adjusted Coordinates (Non-iterative vs. Iterative)</h2>
+        <p class="prose-narrow">
+          Below are the verified adjusted coordinates matching Section 1.9 (non-iterative single-step adjustment) and Section 3.3 (converged 4-iteration horizontal network adjustment) of the assignment report.
+        </p>
+
+        <div class="two-col">
+          <div>
+            <h3>Part 1 — Non-iterative Adjustment (Report §1.9)</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Station</th>
+                    <th class="num">Adjusted X (m)</th>
+                    <th class="num">Adjusted Y (m)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Station 2</strong></td>
+                    <td class="num">5313.7930</td>
+                    <td class="num">1428.5808</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Station 3</strong></td>
+                    <td class="num">5697.0447</td>
+                    <td class="num">1145.1970</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Station 4</strong></td>
+                    <td class="num">5266.7290</td>
+                    <td class="num">1029.2562</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div>
+            <h3>Part 3 — Iterative Adjustment (Report §3.3)</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Station</th>
+                    <th class="num">Adjusted X (m)</th>
+                    <th class="num">Adjusted Y (m)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Station 2</strong></td>
+                    <td class="num">5315.6776</td>
+                    <td class="num">1434.8314</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Station 3</strong></td>
+                    <td class="num">5706.1588</td>
+                    <td class="num">1185.8368</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Station 4</strong></td>
+                    <td class="num">5281.0408</td>
+                    <td class="num">1034.7076</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>3. Statistical Testing &amp; 98% Error Ellipses</h2>
+        <p class="prose-narrow">
+          At the 99% confidence level (<span class="mono">f = 5</span>), the global variance-factor statistic <span class="mono">f·σ̂₀² = 11.1902</span> falls cleanly inside <span class="mono">[0.4117, 16.7496]</span> (<strong>PASS</strong>).
+          All 11 standardised residuals stay below the critical threshold <span class="mono">2.5758</span> (max <span class="mono">1.7796</span>), confirming no gross errors.
+        </p>
+
+        <figure class="figure-card">
+          <img src="../../img/survey-adjustment/network_ellipse.jpg" alt="Horizontal control network with 98 percent point and relative error ellipses">
+          <figcaption>
+            MATLAB network plot showing fixed Station 1, adjusted Stations 2–4, point error ellipses, and relative baseline error ellipses at the 98% confidence level (2 mm scale bar). Station 3 exhibits the largest, most elongated ellipse due to weaker geometric redundancy.
+          </figcaption>
+        </figure>
+
+        <div class="two-col" style="margin-top: 1.5rem;">
+          <div>
+            <h3>Point Error Ellipses (98% Confidence)</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Station</th>
+                    <th class="num">Semi-major a (m)</th>
+                    <th class="num">Semi-minor b (m)</th>
+                    <th class="num">Orientation θ (°)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Station 2</strong></td>
+                    <td class="num">0.0083</td>
+                    <td class="num">0.0053</td>
+                    <td class="num">50.85</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Station 3</strong></td>
+                    <td class="num">0.0225</td>
+                    <td class="num">0.0078</td>
+                    <td class="num">78.27</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Station 4</strong></td>
+                    <td class="num">0.0130</td>
+                    <td class="num">0.0077</td>
+                    <td class="num">29.55</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div>
+            <h3>Relative Error Ellipses (98% Confidence)</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Baseline</th>
+                    <th class="num">Semi-major aᵣ (m)</th>
+                    <th class="num">Semi-minor bᵣ (m)</th>
+                    <th class="num">Orientation θᵣ (°)</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>2 – 3</strong></td>
+                    <td class="num">0.0215</td>
+                    <td class="num">0.0081</td>
+                    <td class="num">71.94</td>
+                  </tr>
+                  <tr>
+                    <td><strong>2 – 4</strong></td>
+                    <td class="num">0.0138</td>
+                    <td class="num">0.0077</td>
+                    <td class="num">45.12</td>
+                  </tr>
+                  <tr>
+                    <td><strong>3 – 4</strong></td>
+                    <td class="num">0.0197</td>
+                    <td class="num">0.0088</td>
+                    <td class="num">62.37</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>4. MATLAB Source Code &amp; Full Report</h2>
+        <p class="prose-narrow">
+          Original MATLAB scripts and observation input files are preserved read-only in <code>data/raw/survey-adjustment/matlab/</code>.
+        </p>
+        <div class="download-grid">
+          <a class="btn btn-primary" href="../../data/raw/survey-adjustment/survey_adjustment_report.pdf" target="_blank" rel="noopener">Open Full Report (.pdf)</a>
+          <a class="btn btn-outline" href="../../data/raw/survey-adjustment/matlab/main.m" download>main.m</a>
+          <a class="btn btn-outline" href="../../data/raw/survey-adjustment/matlab/main_part3.m" download>main_part3.m</a>
+          <a class="btn btn-outline" href="../../data/raw/survey-adjustment/matlab/Part4.m" download>Part4.m</a>
+          <a class="btn btn-outline" href="../../data/raw/survey-adjustment/matlab/ellipse.m" download>ellipse.m</a>
+          <a class="btn btn-outline" href="../../data/raw/survey-adjustment/matlab/plotting.m" download>plotting.m</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container project-pager">
+      <a class="btn btn-outline" href="../taitong/">← Previous: Topographic Survey, Tai Tong</a>
+      <a class="btn btn-primary" href="../hk-dtm/">Next: DTM Interpolation on Real Survey Data →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" data-fact="name">DAI Yiran</div>
+          <div class="footer-tagline">Field-ready surveyor. Data-driven mapper.</div>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../../index.html#about">About</a></li>
+          <li><a href="../../index.html#projects">Projects</a></li>
+          <li><a href="../../index.html#skills">Skills</a></li>
+          <li><a href="../../index.html#experience">Experience</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 <span data-fact="name">DAI Yiran</span></span>
+        <a href="../../index.html" style="color: rgba(255,255,255,0.75);">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/project.js" defer></script>
+</body>
+</html>

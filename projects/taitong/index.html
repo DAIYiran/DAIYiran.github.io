@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topographic Survey, Tai Tong — DAI Yiran</title>
+  <meta name="description" content="Tai Tong Barbecue Area Site No. 1 topographic survey: closed traverse better than 1:7,500, levelling misclosure 0.006 m, 86 detail points reduced and contoured in Python.">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span data-fact="name">DAI Yiran</span>
+      </a>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html#about">About</a></li>
+          <li><a class="nav-link is-active" href="../../index.html#projects">Projects</a></li>
+          <li><a class="nav-link" href="../../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../../index.html#experience">Experience</a></li>
+          <li><a class="nav-link" href="../../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-outline btn-sm" href="../../index.html#projects">← All Projects</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>Topographic Survey, Tai Tong</span>
+        </nav>
+
+        <span class="project-category">Land Surveying · LSGI2375 Field Scheme</span>
+        <h1 class="project-hero-title">Topographic Survey, Tai Tong</h1>
+        <p class="project-hero-lead">
+          End-to-end topographic mapping of Tai Tong Barbecue Area Site No. 1 in HK1980 Grid and Principal Datum:
+          closed control traverse adjusted by Bowditch, closed differential levelling loop, radiation detail survey of
+          <span class="mono" data-fact="detail_points">86</span> points, automated QA screening, and Python-generated 0.1 m contours exported to CAD DXF and PDF.
+        </p>
+
+        <div class="project-meta-row">
+          <span class="tag-soft">Traverse</span>
+          <span class="tag-soft">Levelling</span>
+          <span class="tag-soft">Bowditch Adjustment</span>
+          <span class="tag-soft">Python · ezdxf</span>
+          <span class="tag-soft">HK1980 Grid / mPD</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val">&gt; <span data-fact="traverse_ratio">1:7,500</span></div>
+            <div class="kpi-lbl">Closed Traverse Precision</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val"><span data-fact="levelling_misclosure_m" data-decimals="3">0.006</span> m</div>
+            <div class="kpi-lbl">Levelling Misclosure (Tol. 0.0079 m)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val"><span data-fact="detail_points">86</span> pts</div>
+            <div class="kpi-lbl">Reduced Detail Points</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">0.1 m</div>
+            <div class="kpi-lbl">Contour Interval (3 QA Flags)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>1. Site Background &amp; Survey Method</h2>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Horizontal &amp; Vertical Control</h3>
+            <ul class="detail-list">
+              <li><strong>Closed Traverse:</strong> Observed horizontal angles (Face Left / Face Right) and slope distances with a total station around the barbecue platform perimeter; adjusted by the Bowditch rule with linear closure better than <span class="mono" data-fact="traverse_ratio">1:7,500</span>.</li>
+              <li><strong>Closed Levelling Loop:</strong> Carried out two-peg verified differential levelling across the control stations, achieving a loop misclosure of <span class="mono"><span data-fact="levelling_misclosure_m" data-decimals="3">0.006</span> m</span> against the allowable tolerance of <span class="mono">0.0079 m</span>.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Radiation Detail Survey &amp; Automation</h3>
+            <ul class="detail-list">
+              <li><strong>Detail Pickup:</strong> Collected <span class="mono" data-fact="detail_points">86</span> radiation detail points covering tables (<span class="mono">ST</span>), barbecue pits (<span class="mono">CT</span>), trees, and ground spot heights in HK1980 Grid coordinates and mPD elevations.</li>
+              <li><strong>Automated Plan Production:</strong> Wrote <code>make_plan.py</code> to flag geometric/elevation outliers, exclude trees and flagged points from terrain interpolation, contour at 0.1 m intervals, and export layered AutoCAD DXF (<span class="mono">SPOT, TABLE, BBQ, TREE, CONTOUR, TEXT, QA_FLAG</span>).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>2. Topographic Plan Output (0.1 m Contours)</h2>
+        <p class="prose-narrow">
+          Generated directly from <code>taitong_detail_points.csv</code> via <code>make_plan.py</code>. Click any figure to zoom in.
+        </p>
+
+        <figure class="figure-card">
+          <img src="../../img/taitong/topographic_plan.jpg" alt="Python-generated topographic plan of Tai Tong Barbecue Area Site No. 1 with 0.1 m contours and QA flags">
+          <figcaption>
+            Automated topographic plan of Tai Tong Barbecue Area Site No. 1 showing reduced spot heights (mPD), tables (ST), barbecue pits (CT), trees, 0.1 m contour lines, and QA-flagged points.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>3. Automated QA Screening Results</h2>
+        <p class="prose-narrow">
+          Each table (<code>ST</code>) and barbecue pit (<code>CT</code>) was observed as a multi-corner feature group.
+          Any point deviating more than <strong>5 m in plan</strong> or <strong>0.25 m in reduced level</strong> from its feature-group median is written to <code>qa_flags.csv</code> and excluded from surface contouring so blunders cannot warp the terrain contours.
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table" id="qaTable">
+            <thead>
+              <tr>
+                <th>Point ID</th>
+                <th>Flagged Reason</th>
+                <th>Action in Contouring</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="3">Loading <code>qa_flags.csv</code>…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>4. Field Evidence &amp; Control Sheets</h2>
+        <div class="gallery-grid">
+          <figure class="figure-card">
+            <img src="../../img/taitong/traverse_route.jpg" alt="Tai Tong control traverse route sketch">
+            <figcaption>Control traverse station layout around Tai Tong Barbecue Area Site No. 1.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/taitong/taitong_site.jpg" alt="Tai Tong survey site photograph">
+            <figcaption>Field survey conditions at Tai Tong Barbecue Area.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/taitong/levelling_sheet.jpg" alt="Tai Tong levelling booking sheet">
+            <figcaption>Differential levelling booking sheet closing to 0.006 m (tolerance 0.0079 m).</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/taitong/topo_plan.jpg" alt="Original topographic plan drawing">
+            <figcaption>Original plotted topographic plan for cross-checking against Python CAD export.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>5. Downloads &amp; Reproducibility</h2>
+        <p class="prose-narrow">
+          The CAD DXF, plotted PDF, raw reduced detail CSV, and Python generation script are bundled directly in this folder.
+        </p>
+        <div class="download-grid">
+          <a class="btn btn-primary" href="topographic_plan.dxf" download>Download CAD Plan (.dxf)</a>
+          <a class="btn btn-accent" href="topographic_plan.pdf" target="_blank" rel="noopener">Open Plotted Plan (.pdf)</a>
+          <a class="btn btn-outline" href="taitong_detail_points.csv" download>Detail Points (.csv)</a>
+          <a class="btn btn-outline" href="qa_flags.csv" download>QA Flags (.csv)</a>
+          <a class="btn btn-outline" href="make_plan.py" download>Python Script (make_plan.py)</a>
+        </div>
+        <pre><code>cd projects/taitong
+pip install numpy scipy matplotlib ezdxf
+python3 make_plan.py</code></pre>
+      </div>
+    </section>
+
+    <div class="container project-pager">
+      <a class="btn btn-outline" href="../survey-camp/">← Previous: Tai Tong Survey Camp</a>
+      <a class="btn btn-primary" href="../survey-adjustment/">Next: Least-squares Network Adjustment →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" data-fact="name">DAI Yiran</div>
+          <div class="footer-tagline">Field-ready surveyor. Data-driven mapper.</div>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../../index.html#about">About</a></li>
+          <li><a href="../../index.html#projects">Projects</a></li>
+          <li><a href="../../index.html#skills">Skills</a></li>
+          <li><a href="../../index.html#experience">Experience</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 <span data-fact="name">DAI Yiran</span></span>
+        <a href="../../index.html" style="color: rgba(255,255,255,0.75);">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/project.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (!window.PortfolioCSV) return;
+      window.PortfolioCSV.fetch("qa_flags.csv").then(function (rows) {
+        var tbody = document.querySelector("#qaTable tbody");
+        if (!tbody || rows.length < 2) return;
+        tbody.innerHTML = "";
+        rows.slice(1).forEach(function (cols) {
+          var tr = document.createElement("tr");
+          tr.innerHTML =
+            '<td class="mono"><strong>' + cols[0] + '</strong></td>' +
+            '<td>' + cols[1] + '</td>' +
+            '<td><span class="status-pill status-warn">Excluded from contouring · QA_FLAG layer</span></td>';
+          tbody.appendChild(tr);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

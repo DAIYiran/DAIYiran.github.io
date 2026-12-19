@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DTM Interpolation on Real Survey Data — DAI Yiran</title>
+  <meta name="description" content="LSGI3242A Digital Terrain Modelling: comparing 2nd-order least-squares polynomial and IDW interpolation on 80 Tai Tong survey points via leave-one-out cross-validation (RMSE 0.083 m vs 0.111 m).">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span data-fact="name">DAI Yiran</span>
+      </a>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html#about">About</a></li>
+          <li><a class="nav-link is-active" href="../../index.html#projects">Projects</a></li>
+          <li><a class="nav-link" href="../../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../../index.html#experience">Experience</a></li>
+          <li><a class="nav-link" href="../../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-outline btn-sm" href="../../index.html#projects">← All Projects</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>DTM Interpolation on Real Survey Data</span>
+        </nav>
+
+        <span class="project-category">3D &amp; Terrain · LSGI3242A Digital Terrain Modelling</span>
+        <h1 class="project-hero-title">DTM Interpolation on Real Survey Data</h1>
+        <p class="project-hero-lead">
+          Extending my LSGI3242A Lab 3 MATLAB surface interpolation code to real total-station field observations from Tai Tong.
+          Compares a 2nd-order least-squares polynomial surface against inverse-distance weighting (k = 5, p = 2) on
+          <span class="mono" data-fact="dtm.points_used">80</span> clean survey points using leave-one-out cross-validation (LOOCV).
+        </p>
+
+        <div class="project-meta-row">
+          <span class="tag-soft">DTM</span>
+          <span class="tag-soft">Least Squares Polynomial</span>
+          <span class="tag-soft">IDW (k=5, p=2)</span>
+          <span class="tag-soft">Leave-One-Out CV</span>
+          <span class="tag-soft">MATLAB &amp; Python</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val"><span data-fact="dtm.points_used">80</span> pts</div>
+            <div class="kpi-lbl">Clean Survey Points (Trees &amp; QA Excluded)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val"><span data-fact="dtm.rmse_poly_m" data-decimals="3">0.083</span> m</div>
+            <div class="kpi-lbl">2nd-Order Polynomial LOOCV RMSE</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val"><span data-fact="dtm.rmse_idw_m" data-decimals="3">0.111</span> m</div>
+            <div class="kpi-lbl">IDW (k=5, p=2) LOOCV RMSE</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">−25%</div>
+            <div class="kpi-lbl">RMSE Reduction with Smooth Polynomial</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>1. From Coursework (MATLAB) to Real Field Data (Python)</h2>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>LSGI3242A Lab 3 Method</h3>
+            <p class="prose-narrow">
+              In Lab 3 (<code>Lab3_original.m</code>), I implemented two terrain interpolation models from scratch in MATLAB and tested them on 100 synthetic sample points:
+            </p>
+            <ul class="detail-list">
+              <li><strong>2nd-Order Polynomial Trend Surface:</strong> Fits <span class="mono">z = a₀ + a₁x + a₂y + a₃x² + a₄xy + a₅y²</span> by ordinary least squares.</li>
+              <li><strong>Inverse-Distance Weighting (IDW):</strong> Estimates elevation from the 5 nearest neighbours weighted by <span class="mono">1 / d²</span>.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>Application to Tai Tong Field Survey</h3>
+            <p class="prose-narrow">
+              To test both models on genuine field geometry, I ran the same algorithms on my <a href="../taitong/">Tai Tong detail survey</a> dataset (<code>taitong_detail_points.csv</code>).
+              Tree points and the 3 QA-flagged blunders were removed, leaving <strong class="mono" data-fact="dtm.points_used">80</strong> ground/feature points evaluated by leave-one-out cross-validation (each point predicted from the other 79).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>2. Leave-One-Out Cross-Validation Results</h2>
+        <p class="prose-narrow">
+          Because the Tai Tong barbecue terrace is a gently sloping, near-planar platform, the global 2nd-order polynomial captures the macro-slope smoothly without overfitting local noise.
+          IDW honours every observation exactly and produces "bull's-eye" artefacts around isolated spikes (such as near <code>CT9</code>, where two observations had already been flagged during QA).
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Interpolation Method</th>
+                <th class="num">Points Used</th>
+                <th class="num">LOOCV RMSE (m)</th>
+                <th class="num">Max |Residual| (m)</th>
+                <th>Terrain Behaviour</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>2nd-Order Polynomial (Least Squares)</strong></td>
+                <td class="num" data-fact="dtm.points_used">80</td>
+                <td class="num"><strong><span data-fact="dtm.rmse_poly_m" data-decimals="3">0.083</span></strong></td>
+                <td class="num"><span data-fact="dtm.max_abs_poly_m" data-decimals="3">0.312</span></td>
+                <td><span class="status-pill status-pass">Best fit on gentle planar slope</span></td>
+              </tr>
+              <tr>
+                <td><strong>Inverse-Distance Weighting (k = 5, p = 2)</strong></td>
+                <td class="num" data-fact="dtm.points_used">80</td>
+                <td class="num"><span data-fact="dtm.rmse_idw_m" data-decimals="3">0.111</span></td>
+                <td class="num"><span data-fact="dtm.max_abs_idw_m" data-decimals="3">0.554</span></td>
+                <td><span class="status-pill status-warn">Local bull's-eye artefacts near anomalies</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top: 1.75rem;">Largest Cross-Validation Residuals (Top 6 by IDW |Error|)</h3>
+        <div class="table-wrap">
+          <table class="data-table" id="resTable">
+            <thead>
+              <tr>
+                <th>Point ID</th>
+                <th class="num">Surveyed z (mPD)</th>
+                <th class="num">Poly Residual (m)</th>
+                <th class="num">IDW Residual (m)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="4">Loading <code>cv_residuals.csv</code>…</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>3. Four-Panel Comparison &amp; Original MATLAB Output</h2>
+        <figure class="figure-card">
+          <img src="../../img/hk-dtm/dtm_compare.jpg" alt="Four-panel comparison of 2nd-order polynomial surface, IDW surface, difference map, and leave-one-out residual distributions on Tai Tong survey data">
+          <figcaption>
+            Four-panel DTM comparison produced by <code>dtm_compare.py</code>: polynomial interpolated surface, IDW surface, cross-validation residual scatter, and error comparison across 80 Tai Tong survey points.
+          </figcaption>
+        </figure>
+
+        <figure class="figure-card">
+          <img src="../../img/hk-dtm/lab3_original_output.jpg" alt="Original LSGI3242A Lab 3 MATLAB surface interpolation output on 100 synthetic points">
+          <figcaption>
+            Original LSGI3242A Lab 3 MATLAB benchmark output generated by <code>Lab3_original.m</code> on 100 random sample points.
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>4. Code &amp; Reproducibility</h2>
+        <div class="download-grid">
+          <a class="btn btn-primary" href="dtm_compare.py" download>Python Script (dtm_compare.py)</a>
+          <a class="btn btn-accent" href="Lab3_original.m" download>Original MATLAB (Lab3_original.m)</a>
+          <a class="btn btn-outline" href="cv_residuals.csv" download>LOOCV Residuals (.csv)</a>
+          <a class="btn btn-outline" href="summary.json" download>Summary JSON</a>
+        </div>
+        <pre><code>cd projects/hk-dtm
+python3 dtm_compare.py
+# Output: {'points_used': 80, 'rmse_poly_m': 0.083, 'rmse_idw_m': 0.111, 'max_abs_poly_m': 0.312, 'max_abs_idw_m': 0.554}</code></pre>
+      </div>
+    </section>
+
+    <div class="container project-pager">
+      <a class="btn btn-outline" href="../survey-adjustment/">← Previous: Least-squares Network Adjustment</a>
+      <a class="btn btn-primary" href="../north-point/">Next: Burst-Main Response Workflow →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" data-fact="name">DAI Yiran</div>
+          <div class="footer-tagline">Field-ready surveyor. Data-driven mapper.</div>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../../index.html#about">About</a></li>
+          <li><a href="../../index.html#projects">Projects</a></li>
+          <li><a href="../../index.html#skills">Skills</a></li>
+          <li><a href="../../index.html#experience">Experience</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 <span data-fact="name">DAI Yiran</span></span>
+        <a href="../../index.html" style="color: rgba(255,255,255,0.75);">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/project.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (!window.PortfolioCSV) return;
+      window.PortfolioCSV.fetch("cv_residuals.csv").then(function (rows) {
+        var tbody = document.querySelector("#resTable tbody");
+        if (!tbody || rows.length < 2) return;
+        var header = rows[0].map(function (h) { return h.trim().toLowerCase(); });
+        var idxId = header.indexOf("id");
+        var idxZ = header.findIndex(function (h) { return h === "z" || h === "rl" || h === "z_obs"; });
+        var idxPoly = header.findIndex(function (h) { return h.indexOf("poly") >= 0 && h.indexOf("err") >= 0 || h.indexOf("res_poly") >= 0; });
+        var idxIdw = header.findIndex(function (h) { return h.indexOf("idw") >= 0 && h.indexOf("err") >= 0 || h.indexOf("res_idw") >= 0; });
+        if (idxId < 0) idxId = 0;
+        if (idxZ < 0) idxZ = 1;
+        if (idxPoly < 0) idxPoly = header.length - 2;
+        if (idxIdw < 0) idxIdw = header.length - 1;
+
+        var parsed = rows.slice(1).map(function (c) {
+          return {
+            id: c[idxId],
+            z: parseFloat(c[idxZ]),
+            ep: parseFloat(c[idxPoly]),
+            ei: parseFloat(c[idxIdw])
+          };
+        }).filter(function (r) { return !isNaN(r.ei); });
+
+        parsed.sort(function (a, b) { return Math.abs(b.ei) - Math.abs(a.ei); });
+        tbody.innerHTML = "";
+        parsed.slice(0, 6).forEach(function (r) {
+          var tr = document.createElement("tr");
+          tr.innerHTML =
+            '<td class="mono"><strong>' + r.id + '</strong></td>' +
+            '<td class="num">' + r.z.toFixed(3) + '</td>' +
+            '<td class="num">' + (r.ep >= 0 ? "+" : "") + r.ep.toFixed(3) + '</td>' +
+            '<td class="num"><strong>' + (r.ei >= 0 ? "+" : "") + r.ei.toFixed(3) + '</strong></td>';
+          tbody.appendChild(tr);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

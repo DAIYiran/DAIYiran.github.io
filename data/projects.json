@@ -1,0 +1,152 @@
+[
+  {
+    "id": "survey-camp",
+    "category": "Land Surveying",
+    "title": "Road Setting-out & Control Survey, Tai Tong Survey Camp",
+    "desc": "Link traverse at 1:15,078 and levelling loop closing to 1 mm; set out 6 road-curve chainages, 5 within 10 mm on independent check, and caught another group's instrument-mode error.",
+    "tags": [
+      "Traverse",
+      "Levelling",
+      "Curve Setting-out",
+      "Check Survey"
+    ],
+    "img": "img/survey-camp.jpg",
+    "link": "projects/survey-camp/",
+    "ready": true
+  },
+  {
+    "id": "taitong",
+    "category": "Land Surveying",
+    "title": "Topographic Survey, Tai Tong",
+    "desc": "Closed traverse better than 1:7,500, levelling misclosure 0.006 m, 86 detail points reduced and contoured by Python script.",
+    "tags": [
+      "Traverse",
+      "Levelling",
+      "Bowditch Adjustment",
+      "Python"
+    ],
+    "img": "img/taitong.jpg",
+    "link": "projects/taitong/",
+    "ready": true
+  },
+  {
+    "id": "survey-adjustment",
+    "category": "Land Surveying",
+    "title": "Least-squares Network Adjustment",
+    "desc": "Parametric least-squares adjustment of a horizontal control network from distance and angle observations, with error ellipses.",
+    "tags": [
+      "Least Squares",
+      "Error Ellipses",
+      "Network Adjustment",
+      "MATLAB"
+    ],
+    "img": "img/survey-adjustment.jpg",
+    "link": "projects/survey-adjustment/",
+    "ready": true
+  },
+  {
+    "id": "hk-dtm",
+    "category": "3D & Terrain",
+    "title": "DTM Interpolation on Real Survey Data",
+    "desc": "Applied my LSGI3242A polynomial and IDW interpolation code to 80 Tai Tong survey points; leave-one-out RMSE 0.083 m vs 0.111 m.",
+    "tags": [
+      "DTM",
+      "Least Squares",
+      "IDW",
+      "Cross-validation"
+    ],
+    "img": "img/hk-dtm.jpg",
+    "link": "projects/hk-dtm/",
+    "ready": true
+  },
+  {
+    "id": "fyp-siting",
+    "category": "GIS & Mapping",
+    "title": "Methanol Refuelling Station Siting (FYP)",
+    "desc": "AHP-GIS screening of 60 existing LPG stations; five-site scenarios trade coverage efficiency against district fairness.",
+    "tags": [
+      "AHP",
+      "MCLP",
+      "Network Analysis",
+      "Python"
+    ],
+    "img": "img/fyp-siting.jpg",
+    "link": "projects/fyp-siting/",
+    "ready": false
+  },
+  {
+    "id": "north-point",
+    "category": "Land Surveying",
+    "title": "Burst-Main Response Workflow, North Point",
+    "desc": "GIS–CCTV–BIM workflow to locate burst mains and plan the minimum excavation (simulated data).",
+    "tags": [
+      "Utility Survey",
+      "GIS",
+      "CCTV",
+      "BIM"
+    ],
+    "img": "img/north-point.jpg",
+    "link": "projects/north-point/",
+    "ready": true
+  },
+  {
+    "id": "insar",
+    "category": "Remote Sensing",
+    "title": "InSAR Ground Deformation",
+    "desc": "Subsidence mapping from public InSAR data in California's Central Valley, peaking at −224 mm/yr.",
+    "tags": [
+      "InSAR",
+      "Rasterio",
+      "Python",
+      "Subsidence"
+    ],
+    "img": "img/insar.jpg",
+    "link": "projects/insar/",
+    "ready": true
+  },
+  {
+    "id": "postgis",
+    "category": "GIS & Mapping",
+    "title": "PostGIS Sports Facility Database",
+    "desc": "774 facility records with constraints, spatial views, coverage queries and QA scripts.",
+    "tags": [
+      "PostgreSQL",
+      "PostGIS",
+      "SQL",
+      "Data QA"
+    ],
+    "img": "img/postgis.jpg",
+    "link": "projects/postgis/",
+    "ready": true
+  },
+  {
+    "id": "ocean-park",
+    "category": "GIS & Mapping",
+    "title": "Ocean Park GIS Query System",
+    "desc": "Java desktop GIS with nearest, top-N, buffer and zone queries on field-collected POIs for the Waterfront and Summit.",
+    "tags": [
+      "Java",
+      "Swing GUI",
+      "Spatial Query",
+      "Field POI"
+    ],
+    "img": "img/ocean-park.jpg",
+    "link": "projects/ocean-park/",
+    "ready": true
+  },
+  {
+    "id": "sri-lanka",
+    "category": "GIS & Mapping",
+    "title": "Sri Lanka Historical Mapping",
+    "desc": "Georeferenced 1650, 1785 and 1885 maps to trace Colombo's coastline; 48-POI visitor map for Kandy.",
+    "tags": [
+      "Georeferencing",
+      "Cartography",
+      "Historical Maps",
+      "GIS"
+    ],
+    "img": "img/sri-lanka.jpg",
+    "link": "projects/sri-lanka/",
+    "ready": true
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "name": "DAI Yiran",
+  "title": "Spatial Data Science & Smart Cities Student",
+  "school": "The Hong Kong Polytechnic University",
+  "degree": "BSc (Hons) Scheme in Spatial Data Science and Smart Cities (Urban Informatics and Smart Cities)",
+  "years": "2024 – 2027",
+  "badges": [
+    "HKIS Member",
+    "ISUI Member"
+  ],
+  "stats": {
+    "year": "Final Year Student",
+    "projects": "9+ Projects"
+  },
+  "setting_out": {
+    "marks": 6,
+    "tolerance_m": 0.015,
+    "stations": [
+      "612",
+      "613"
+    ]
+  },
+  "traverse_ratio": "1:7,500",
+  "levelling_misclosure_m": 0.006,
+  "detail_points": 86,
+  "postgis_records": 774,
+  "fyp": {
+    "candidates": 60,
+    "ahp_weights": [
+      0.54,
+      0.3,
+      0.16
+    ],
+    "baseline_all60_8km_industrial_pct": 93.2
+  },
+  "insar_public_max_mm_yr": -224,
+  "award": "Micro Fund 2026/27 Cohort 1 Semi-Final Winner",
+  "email": "yiran.dai@connect.polyu.hk",
+  "github": "https://github.com/DAIYiran",
+  "linkedin": "",
+  "survey_camp": {
+    "traverse_length_m": 299.2,
+    "angular_misclosure_sec": -11.8,
+    "linear_misclosure_m": 0.0198,
+    "traverse_ratio": "1:15,078",
+    "levelling_misclosure_m": 0.001,
+    "levelling_setups": 7,
+    "chainages": 6,
+    "within_10mm": 5,
+    "max_dplan_m": 0.0123
+  },
+  "dtm": {
+    "points_used": 80,
+    "rmse_poly_m": 0.083,
+    "rmse_idw_m": 0.111,
+    "max_abs_poly_m": 0.312,
+    "max_abs_idw_m": 0.554
+  }
+}

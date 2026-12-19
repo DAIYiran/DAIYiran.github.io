@@ -1,0 +1,19 @@
+district_name,n_types_present,n_facilities,missing_types
+CENTRAL AND WESTERN,6,40,"Sports Ground, Tennis Court"
+YAU TSIM MONG,6,37,"Country Park, Sports Ground"
+KOWLOON CITY,7,50,Country Park
+KWAI TSING,7,59,Country Park
+KWUN TONG,7,52,Country Park
+SHAM SHUI PO,7,47,Country Park
+WONG TAI SIN,7,38,Country Park
+EASTERN,8,45,-
+ISLANDS,8,33,-
+NORTH,8,58,-
+SAI KUNG,8,39,-
+SHA TIN,8,46,-
+SOUTHERN,8,24,-
+TAI PO,8,41,-
+TSUEN WAN,8,39,-
+TUEN MUN,8,44,-
+WAN CHAI,8,25,-
+YUEN LONG,8,57,-

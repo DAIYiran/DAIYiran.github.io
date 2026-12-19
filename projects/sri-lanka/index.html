@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Lanka Historical Mapping — DAI Yiran</title>
+  <meta name="description" content="Georeferencing 1650 Portuguese, 1785 Dutch VOC, and 1885 British historical maps of Colombo in ArcGIS Pro to trace coastal reclamation, plus a cultural heritage visitor map of Kandy.">
+  <link rel="stylesheet" href="../../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="7"></circle>
+            <line x1="12" y1="2" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </span>
+        <span data-fact="name">DAI Yiran</span>
+      </a>
+      <button class="nav-toggle" type="button" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="Toggle navigation">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="../../index.html#about">About</a></li>
+          <li><a class="nav-link is-active" href="../../index.html#projects">Projects</a></li>
+          <li><a class="nav-link" href="../../index.html#skills">Skills</a></li>
+          <li><a class="nav-link" href="../../index.html#experience">Experience</a></li>
+          <li><a class="nav-link" href="../../index.html#contact">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a class="btn btn-outline btn-sm" href="../../index.html#projects">← All Projects</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="project-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../../index.html#projects">Projects</a>
+          <span aria-hidden="true">/</span>
+          <span>Sri Lanka Historical Mapping</span>
+        </nav>
+
+        <span class="project-category">GIS &amp; Mapping · Service-Learning Cartography (May – Jun 2026)</span>
+        <h1 class="project-hero-title">Sri Lanka Historical Mapping</h1>
+        <p class="project-hero-lead">
+          Historical GIS and heritage cartography for Sri Lanka: georeferenced <strong>1650 Portuguese</strong>, <strong>1785 Dutch Fort VOC</strong>, and <strong>1885 British Harbour</strong> charts in <strong>ArcGIS Pro</strong> to trace Colombo's multi-century coastline reclamation, paired with a curated heritage visitor map for the Sacred City of Kandy.
+        </p>
+
+        <div class="project-meta-row">
+          <span class="tag-soft">Georeferencing</span>
+          <span class="tag-soft">ArcGIS Pro</span>
+          <span class="tag-soft">Historical Cartography</span>
+          <span class="tag-soft">Coastline Change</span>
+          <span class="tag-soft">Heritage POIs</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-val">3 Eras</div>
+            <div class="kpi-lbl">1650 · 1785 · 1885 Colombo Maps</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">235+ yrs</div>
+            <div class="kpi-lbl">Tracked Harbour &amp; Shoreline Evolution</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">ArcGIS Pro</div>
+            <div class="kpi-lbl">Georeferencing &amp; Shoreline Digitising</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val">Kandy</div>
+            <div class="kpi-lbl">UNESCO Heritage Visitor Map &amp; POI Table</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>1. Colombo Coastline Evolution (1650 → 1785 → 1885)</h2>
+        <p class="prose-narrow">
+          By anchoring stable colonial fort bastions, street intersections, and harbour landmarks as ground control points in <strong>ArcGIS Pro</strong>, three archival maps were brought into a common modern spatial reference so Colombo's successive breakwaters and coastal reclamation could be overlaid directly onto today's urban fabric ("Colombo — A City Pushed to the Sea").
+        </p>
+
+        <div class="gallery-grid-3">
+          <figure class="figure-card">
+            <img src="../../img/sri-lanka/colombo_1650.jpg" alt="1650 Portuguese historical map of Colombo">
+            <figcaption><strong>1650 (Portuguese Era):</strong> Early fortified headland and natural bay prior to major harbour engineering.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/sri-lanka/colombo_1785.jpg" alt="1785 Dutch Fort VOC historical map of Colombo">
+            <figcaption><strong>1785 (Dutch VOC Fort):</strong> Star-fortified Colombo Fort, Pettah grid, and Beira Lake canal network.</figcaption>
+          </figure>
+          <figure class="figure-card">
+            <img src="../../img/sri-lanka/colombo_1885.jpg" alt="1885 British Harbour chart of Colombo">
+            <figcaption><strong>1885 (British Harbour Chart):</strong> Construction of the southwest breakwater, reclaimed wharves, and deep-water port.</figcaption>
+          </figure>
+        </div>
+
+        <div class="download-grid" style="margin-top: 1.5rem;">
+          <a class="btn btn-primary" href="../../data/raw/sri-lanka/Layout1.pdf" target="_blank" rel="noopener">Open Colombo Overlay Poster (Layout1.pdf)</a>
+          <a class="btn btn-outline" href="../../data/raw/sri-lanka/colombo_historical_poster_layout_with_user_overlays.svg" target="_blank" rel="noopener">View Vector Overlay (.svg)</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="detail-section">
+      <div class="container">
+        <h2>2. Sacred City of Kandy — Heritage Visitor Map</h2>
+        <p class="prose-narrow">
+          Alongside the Colombo coastline study, I compiled a visitor-oriented cartographic map for Kandy spanning Pre-Kandyan (1300s), Kandyan Kingdom (1592–1815), British Colonial (1815–1876), and UNESCO World Heritage (1988) landmarks.
+        </p>
+
+        <figure class="figure-card">
+          <img src="../../img/sri-lanka/kandy_map.jpg" alt="Heritage visitor map of Kandy, Sri Lanka">
+          <figcaption>Cartographic visitor map for Kandy displaying cultural, religious, and colonial landmarks around Kandy Lake.</figcaption>
+        </figure>
+
+        <h3 style="margin-top: 1.75rem;">Documented Historical Heritage POIs (from <code>02_kandy_historical_pois.csv</code>)</h3>
+        <p class="prose-narrow" style="font-size: 0.9rem;">
+          The structured historical CSV bundled in the repository records <strong>18</strong> key heritage sites across five eras (the broader visitor map layout includes additional tourist amenities).
+        </p>
+
+        <div class="table-wrap">
+          <table class="data-table" id="kandyTable">
+            <thead>
+              <tr>
+                <th>Site Name</th>
+                <th>Period</th>
+                <th class="num">Year</th>
+                <th class="num">Lat, Lon</th>
+                <th>Significance</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td colspan="5">Loading <code>02_kandy_historical_pois.csv</code>…</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="download-grid" style="margin-top: 1.25rem;">
+          <a class="btn btn-outline" href="../../data/raw/sri-lanka/02_kandy_historical_pois.csv" download>Download Kandy Historical POIs (.csv)</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="container project-pager">
+      <a class="btn btn-outline" href="../ocean-park/">← Previous: Ocean Park GIS Query System</a>
+      <a class="btn btn-primary" href="../../index.html#projects">Back to All Projects →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand" data-fact="name">DAI Yiran</div>
+          <div class="footer-tagline">Field-ready surveyor. Data-driven mapper.</div>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../../index.html#about">About</a></li>
+          <li><a href="../../index.html#projects">Projects</a></li>
+          <li><a href="../../index.html#skills">Skills</a></li>
+          <li><a href="../../index.html#experience">Experience</a></li>
+          <li><a href="../../index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2027 <span data-fact="name">DAI Yiran</span></span>
+        <a href="../../index.html" style="color: rgba(255,255,255,0.75);">Back to Portfolio</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/project.js" defer></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      if (!window.PortfolioCSV) return;
+      window.PortfolioCSV.fetch("../../data/raw/sri-lanka/02_kandy_historical_pois.csv").then(function (rows) {
+        var tbody = document.querySelector("#kandyTable tbody");
+        if (!tbody || rows.length < 2) return;
+        tbody.innerHTML = "";
+        rows.slice(1).forEach(function (c) {
+          var tr = document.createElement("tr");
+          tr.innerHTML =
+            '<td><strong>' + c[0] + '</strong></td>' +
+            '<td>' + c[1] + '</td>' +
+            '<td class="num">' + c[2] + '</td>' +
+            '<td class="num">' + parseFloat(c[3]).toFixed(4) + ', ' + parseFloat(c[4]).toFixed(4) + '</td>' +
+            '<td>' + c[6] + '</td>';
+          tbody.appendChild(tr);
+        });
+      });
+    });
+  </script>
+</body>
+</html>

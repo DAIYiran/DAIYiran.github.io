@@ -1,0 +1,17 @@
+id,name,lon,lat,type,zone
+1,高峰乐园广场洗手间 Summit Plaza Toilet,1141708410,22234233,toliets,summit
+2,动感天地洗手间 Thrill Mountain Toilet,1141721750,22234636,toliets,summit
+3,热带激流洗手间 Rapids Toilet,1141720210,22234238,toliets,summit
+4,海豚探秘洗手间 Dolphin Explorations Toilet,1141708070,22233415,toliets,summit
+5,冰极餐厅洗手间 Tuxedos Restaurant Toilet,1141712220,22235546,toliets,summit
+6,高峰乐园登山缆车洗手间 Summit Cable Car Toilet,1141715000,22234500,toliets,summit
+7,摩天巨轮洗手间 The Giant Wheel Toilet,1141721630,22231892,toliets,summit
+8,麦当劳餐厅洗手间 McDonald's Toilet,1141724840,22232092,toliets,summit
+9,湾景餐厅洗手间 Bayview Restaurant Toilet,1141725000,22233611,toliets,summit
+10,冰极餐厅 Tuxedos Restaurant,1141712220,22235546,restaurant,summit
+11,海洋冰室 Café Ocean,1141716760,22231939,restaurant,summit
+12,麦当劳餐厅 McDonald's,1141724840,22232092,restaurant,summit
+13,湾景餐厅 The Bayview Restaurant,1141725000,22233611,restaurant,summit
+14,北极购物村 The Lodge,1141716540,22235262,shop,summit
+15,海洋金银岛 Ocean Paradise,1141716540,22233219,shop,summit
+16,热带雨林礼品店 Rainforest Gift Shop,1141710900,22234371,shop,summit

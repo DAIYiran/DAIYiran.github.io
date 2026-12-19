@@ -1,0 +1,10 @@
+station,point,N,E,h,err_N,err_E,err_h,note
+613,1311,818650.2093,836537.2212,30.1719921,0.004,0.002,0.02,transcribed from handwritten calc page 13
+613,1312,818649.8661,836538.1593,30.17678,0.001,0.003,0.08,transcribed from handwritten calc page 13
+613,1313,818649.5172,836539.0961,30.16965559,0.002,0.001,0.025,transcribed from handwritten calc page 13
+612,1311,818650.2131,836537.2205,30.1735,0.001,0.005,0.023,transcribed from handwritten calc page 14
+612,1312,818649.8638,836538.1651,30.1712,0.0012,0.009,0.003,transcribed from handwritten calc page 14
+612,1313,818649.5138,836539.0988,30.1727,0.0032,0.0022,0.028,transcribed from handwritten calc page 15
+612,1211,818651.2350,836536.3600,30.1742,0.000,0.014,0.022,transcribed from handwritten calc page 15
+612,1212,818650.8601,836537.3006,30.1740,0.0009,0.0004,0.006,transcribed from handwritten calc page 15
+612,1213,818650.4847,836538.2279,30.175889,0.0029,0.00109,0.032,transcribed from handwritten calc page 15

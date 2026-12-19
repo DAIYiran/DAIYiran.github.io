@@ -1,0 +1,307 @@
+name,facility_type,district,address,lon,lat
+North District Sports Ground,Basketball Court,NORTH,"26 Tin Ping Road, Sheung Shui",114.1306093,22.50626772
+Kwai Chung Sports Ground,Basketball Court,KWAI TSING,"93 Hing Shing Road, Kwai Chung",114.1252854,22.35836784
+Cheung Chau Sports Ground,Basketball Court,ISLANDS,"Fa Ping Road, Cheung Chau",114.0329765,22.20658337
+Perth Street Sports Ground,Basketball Court,KOWLOON CITY,"Shek Ku Street, Ho Man Tin",114.1810771,22.32059208
+Sham Shui Po Sports Ground,Basketball Court,SHAM SHUI PO,"3 Hing Wah Street, Cheung Sha Wan",114.1524948,22.3370648
+Fanling Recreation Ground,Basketball Court,NORTH,"San Wan Road, Fanling",114.137662,22.49347624
+Tung Cheong Street Sports Centre,Basketball Court,TAI PO,"3/F, Tai Po Tung Cheong Street Leisure Building, 25 Tung Cheong Street, Tai Po",114.1700273,22.4498872
+Sham Shui Po Sports Centre,Basketball Court,SHAM SHUI PO,"2/F., Sham Shui Po Leisure and Cultural Building, 38 Sham Mong Road, Sham Shui Po, Kowloon",114.149114,22.33051381
+Tai Po Hui Sports Centre,Basketball Court,TAI PO,"6/F, Tai Po Complex, 8 Heung Sze Wui Street, Tai Po",114.1664042,22.44629379
+Island East Sports Centre,Basketball Court,EASTERN,"52 Lei King Road, Sai Wan Ho",114.2222871,22.28472521
+Choi Wing Road Sports Centre,Basketball Court,KWUN TONG,"58 Choi Wing Road, Kwun Tong",114.216519,22.3293498
+Cheung Fat Sports Centre,Basketball Court,KWAI TSING,"4/F, Cheung Fat Plaza, Cheung Fat Estate, Tsing Yi",114.1030573,22.36243202
+Che Kung Temple Sports Centre,Basketball Court,SHA TIN,"No. 10, Sha Tin Tau Road, Sha Tin",114.185574,22.37222827
+Siu Lun Sports Centre,Basketball Court,TUEN MUN,"2-5/F Tuen Mun Siu Lun Government Complex, 19 Siu Lun Street, Tuen Mun, N.T.",113.9791988,22.38425395
+Hong Kong Park Sports Centre,Basketball Court,CENTRAL AND WESTERN,"29 Cotton Tree Drive, Central",114.1592924,22.27734356
+Tsuen Wan Sports Centre,Basketball Court,TSUEN WAN,"53 Wing Shun Street, Tsuen Wan, N.T.",114.1126364,22.3659553
+Sheung Wan Sports Centre,Basketball Court,CENTRAL AND WESTERN,"11/F Sheung Wan Municipal Services Building, 345 Queen's Road Central",114.1496265,22.28600261
+Shek Tong Tsui Sports Centre,Basketball Court,CENTRAL AND WESTERN,"5/F Shek Tong Tsui Municipal Services Building, 470 Queen's Road West",114.1360511,22.28571982
+Smithfield Sports Centre,Basketball Court,CENTRAL AND WESTERN,"4/F, Smithfield Municipal Services Building, 12K Smithfield Road, Kennedy Town, Western",114.1286388,22.28194298
+Sun Yat Sen Memorial Park Sports Centre,Basketball Court,CENTRAL AND WESTERN,"18 Eastern Street North, Sai Ying Pun",114.1434928,22.29017362
+Long Ping Sports Centre,Basketball Court,YUEN LONG,"Unit 202, 2/F, Long Ping Commercial Centre, Long Ping Estate, Yuen Long",114.0231921,22.45029662
+Yuen Long Sports Centre,Basketball Court,YUEN LONG,"3/F, Yuen Long Leisure and Cultural Building, 52 Ma Tin Road, Yuen Long",114.0238643,22.4414664
+Tsing Yi Southwest Sports Centre,Basketball Court,KWAI TSING,"70 Chung Mei Road, Tsing Yi, New,Territories",114.1020669,22.35154434
+Harbour Road Sports Centre,Basketball Court,WAN CHAI,"27 Harbour Road, Wanchai",114.176787,22.28121865
+Tsuen King Circuit Sports Centre,Basketball Court,TSUEN WAN,"38 Mei Wan Street, Tsuen King Circuit, Tsuen Wan",114.1112445,22.37767005
+Heng On Sports Centre,Basketball Court,SHA TIN,"4/F., Heng On Commercial Centre, Heng On Estate, Ma On Shan, Sha Tin",114.2278661,22.41668708
+Tin Fai Road Sports Centre,Basketball Court,YUEN LONG,"No. 63, Tin Shui Road, Tin Shui Wai, Yuen Long, N.T.",113.9970215,22.4647959
+Hang Hau Sports Centre,Basketball Court,SAI KUNG,"1-3/F, Sai Kung Tseung Kwan O Government Complex, 38 Pui Shing Road, Tseung Kwan O.",114.2682352,22.31717358
+Po Wing Road Sports Centre,Basketball Court,NORTH,"19 Pak Wo Road, Sheung Shui, New Territories",114.1283995,22.49696848
+Ping Shan Tin Shui Wai Sports Centre,Basketball Court,YUEN LONG,"1, Tsui Sing Road, Tin Shui Wai, Yuen Long",114.0046536,22.44739269
+Chai Wan Sports Centre,Basketball Court,EASTERN,"6 Yee Shun Street, Chai Wan",114.2399096,22.26485191
+Siu Sai Wan Sports Centre,Basketball Court,EASTERN,"2/F - 4/F, Siu Sai Wan Complex, 15 Siu Sai Wan Road, Hong Kong",114.2495529,22.26357455
+Fu Heng Sports Centre,Basketball Court,TAI PO,"1/F, Fu Heng Shopping Centre, Fu Heng Estate, Tai Po",114.1713559,22.45828936
+Sai Wan Ho Sports Centre,Basketball Court,EASTERN,"2/F Sai Wan Ho Municipal Services Building, 111 Shau Kei Wan Road, Shaukiwan",114.2227229,22.28205202
+Cheung Sha Wan Sports Centre,Basketball Court,SHAM SHUI PO,"J/O Hing Wah Street & Cheung Sha Wan Road, Sham Shui Po",114.1534702,22.33796529
+Tung Chung Man Tung Road Sports Centre,Basketball Court,ISLANDS,"G/F., Tung Chung Municipal Services Building, 39 Man Tung Road, Tung Chung",113.9438309,22.29058776
+Ap Lei Chau Sports Centre,Basketball Court,SOUTHERN,"8 Hung Shing Street, Apleichau",114.1554162,22.24448053
+Mui Wo Sports Centre,Basketball Court,ISLANDS,"1/F, Mui Wo Municipal Services Building, 9 Ngan Shek Street, Lantau Island",113.9964788,22.26698558
+Wai Tsuen Sports Centre,Basketball Court,TSUEN WAN,"6 Miu Kong Street, Tsuen Wan",114.1224907,22.37231912
+Wong Chuk Hang Sports Centre,Basketball Court,SOUTHERN,"168 Wong Chuk Hang Road, Aberdeen",114.1733916,22.24973776
+Yue Kwong Road Sports Centre,Basketball Court,SOUTHERN,Aberdeen Reservoir Road,114.1570063,22.25051322
+Tin Shui Sports Centre,Basketball Court,YUEN LONG,"7 Tin Shui Road, Tin Shui Wai, Yuen Long",113.9979759,22.45476779
+To Kwa Wan Sports Centre,Basketball Court,KOWLOON CITY,"66 Ha Heung Road, To Kwa Wan",114.190123,22.31884869
+Aberdeen Sports Centre,Basketball Court,SOUTHERN,"6/F Aberdeen Municipal Services Building, 203 Aberdeen Main Road, Aberdeen",114.154358,22.24956466
+Cheung Chau Sports Centre,Basketball Court,ISLANDS,"Nam She Tong, Cheung Chau",114.0311775,22.20750832
+Lai King Sports Centre,Basketball Court,KWAI TSING,"60 Lai Cho Road, Lai King, Kwai Chung",114.1276738,22.34987084
+Tai Wo Hau Sports Centre,Basketball Court,KWAI TSING,"39 Tai Ha Street, Tai Wo Hau, Kwai Chung",114.124919,22.37011646
+North Kwai Chung Tang Shiu Kin Sports Centre,Basketball Court,KWAI TSING,"292 Wo Yi Hop Road, Kwai Chung",114.1375306,22.37367805
+Tai Hing Sports Centre,Basketball Court,TUEN MUN,"38 Tsing Chung Koon Road, Tuen Mun",113.9731896,22.40316562
+Shui Wo Street Sports Centre,Basketball Court,KWUN TONG,"8/F & 9/F,Shui Wo Street Municipal Services Building,9 Shui Wo Street, Kwun Tong,Kowloon.",114.2242771,22.31566352
+Lam Tin South Sports Centre,Basketball Court,KWUN TONG,"170 Pik Wan Road, Lam Tin, Kwun Tong",114.2388401,22.30386464
+Stanley Sports Centre,Basketball Court,SOUTHERN,"U/G, 6 Stanley Maket Road, Stanley",114.212208,22.21915603
+Po Kong Village Road Sports Centre,Basketball Court,WONG TAI SIN,"120 Po Kong Village Road, Wong Tai Sin",114.2015904,22.34546046
+Java Road Sports Centre,Basketball Court,EASTERN,"3/F, Java Road Municipal Services Building, 99 Java Road,North Point",114.1993976,22.29225252
+Po On Road Sports Centre,Basketball Court,SHAM SHUI PO,"1/F & 2/F Po On Road Municipal Services Building, 325-329 Po On Road, Sham Shui Po",114.1573918,22.33861872
+Hin Keng Sports Centre,Basketball Court,SHA TIN,"Hin Keng Commercial Centre, Hin Keng Estate, Sha Tin",114.1713403,22.36307184
+Tin Shui Wai Sports Centre,Basketball Court,YUEN LONG,"1 Tin Pak Road, Tin Shui Wai, Yuen Long",114.0065445,22.45501185
+Tsui Lam Sports Centre,Basketball Court,SAI KUNG,"Tsui Lam Estate, Sai Kung",114.2495347,22.32222843
+Po Lam Sports Centre,Basketball Court,SAI KUNG,"Po Lam Estate, Tseung Kwan O, Sai Kung",114.2551081,22.32585613
+Tsing Yi Sports Centre,Basketball Court,KWAI TSING,"2/F, Tsing Yi Municipal Services Building, 38 Tsing Luk Street, Tsing Yi",114.1064596,22.35409834
+Hiu Kwong Street Sports Centre,Basketball Court,KWUN TONG,"2 Hiu Kwong Street, Kwun Tong",114.227695,22.3197985
+Yau Oi Sports Centre,Basketball Court,TUEN MUN,"3 Hing On Lane, Tuen Mun",113.9718172,22.38542805
+Yuen Wo Road Sports Centre,Basketball Court,SHA TIN,"4 Yuen Wo Road, Sha Tin",114.1925663,22.38293835
+Lockhart Road Sports Centre,Basketball Court,WAN CHAI,"10/F Lockhart Road Municipal Services Building, 225 Hennessy Road, Wanchai",114.1754189,22.27807599
+Tai Wo Sports Centre,Basketball Court,TAI PO,"Podium Level, Tai Wo Shopping Centre, Tai Wo Estate, Tai Po",114.1605822,22.45100107
+Lung Sum Avenue Sports Centre,Basketball Court,NORTH,"155 Jockey Club Road, Sheung Shui",114.1304474,22.50497904
+Lai Chi Kok Park Sports Centre,Basketball Court,SHAM SHUI PO,"1 Lai Wan Road, Lai Chi Kok, Kowloon",114.1382096,22.34069864
+Quarry Bay Sports Centre,Basketball Court,EASTERN,"6/F & 7/F, Quarry Bay Municipal Services Building, 38 Quarry Bay Street, Quarry Bay",114.2117876,22.28368928
+Fa Yuen Street Sports Centre,Basketball Court,YAU TSIM MONG,"13/F Fa Yuen Street Municipal Services Building, 123A Fa Yuen Street, Mong Kok",114.1707013,22.32078166
+Fu Shin Sports Centre,Basketball Court,TAI PO,"Multi Car-Park Building, Fu Shin Estate, Tai Po",114.1741153,22.45388257
+Hung Hom Municipal Services Building Sports Centre,Basketball Court,KOWLOON CITY,"3-5/F Hung Hom Municipal Services Building, 11 Ma Tau Wai Road, Hung Hom, Kowloon",114.1873559,22.30727166
+Pei Ho Street Sports Centre,Basketball Court,SHAM SHUI PO,"5/F Pei Ho Street Municipal Services Building, 333 Ki Lung Street, Sham Shui Po",114.1611302,22.32924268
+Choi Hung Road Sports Centre,Basketball Court,WONG TAI SIN,"Sheung Hei Street, Wong Tai Sin",114.1964538,22.33712595
+Wong Nai Chung Sports Centre,Basketball Court,WAN CHAI,"4/F,Wong Nai Chung Municipal Services Building, 2 Yuk Sau Street, Happy Valley",114.1857521,22.26894576
+Fung Kam Street Sports Centre,Basketball Court,YUEN LONG,"20 Fung Yau Street North, Yuen Long",114.0330312,22.44306328
+Osman Ramju Sadick Memorial Sports Centre,Basketball Court,KWAI TSING,"176 Hing Fong Road, Kwai Chung",114.1295243,22.36112346
+Mei Lam Sports Centre,Basketball Court,SHA TIN,"Mei Lam Estate Phase III, Tai Wai, Sha Tin",114.1754955,22.37908307
+Fat Kwong Street Sports Centre,Basketball Court,KOWLOON CITY,"18 Good Shepherd Street, Ho Man Tin",114.181106,22.31483056
+Leung Tin Sports Centre,Basketball Court,TUEN MUN,"4/F, Carpark Building, Tin King Estate, Tuen Mun",113.9650849,22.40660484
+Tai Po Sports Centre,Basketball Court,TAI PO,"13 Ting Tai Road, Tai Po",114.1648953,22.45533606
+Kowloon City Sports Centre,Basketball Court,KOWLOON CITY,"3/F, Kln City Municipal Services Building, 100 Nga Tsin Wai Road, Kowloon City",114.1888912,22.32964034
+Chuk Yuen Sports Centre,Basketball Court,WONG TAI SIN,"Chuk Yuen North Estate, Chuk Yuen Road, Wong Tai Sin",114.1935135,22.34552471
+Tin Ping Sports Centre,Basketball Court,NORTH,"3/F., Tin Ping Estate Shopping Centre, Tin Ping Estate, North",114.1336454,22.50331834
+Tsuen Wan West Sports Centre,Basketball Court,TSUEN WAN,"68 Hoi On Road, Tsuen Wan",114.1005091,22.37047704
+Wo Hing Sports Centre,Basketball Court,NORTH,"8 Wo Ming Lane, Fanling",114.1431354,22.48475411
+Ma On Shan Sports Centre,Basketball Court,SHA TIN,"14 On Chun Street, Ma On Shan, Shatin",114.2295597,22.42602405
+Peng Chau Sports Centre,Basketball Court,ISLANDS,"Peng Chau Municipal Services Building, 6 Po Peng Street, Peng Chau",114.038055,22.28488899
+Yeung Uk Road Sports Centre,Basketball Court,TSUEN WAN,"4/F Yeung Uk Road Municipal Services Building, 45 Yeung Uk Road, Tsuen Wan",114.1145206,22.36899301
+Ngau Chi Wan Sports Centre,Basketball Court,WONG TAI SIN,"1/F, Ngau Chi Wan Municipal Services Building, 11 Clear Water Bay Road, Kowloon",114.2096356,22.3345501
+Morse Park Sports Centre,Basketball Court,WONG TAI SIN,"Fung Mo Street, WTS",114.1901248,22.33830959
+Boundary Street Sports Centre No. 1,Basketball Court,YAU TSIM MONG,"200 Sai Yee Street, Mong Kok",114.1709146,22.32559497
+Boundary Street Sports Centre No. 2,Basketball Court,YAU TSIM MONG,"200 Sai Yee Street, Mong Kok",114.1705264,22.32608261
+Shek Kip Mei Park Sports Centre,Basketball Court,SHAM SHUI PO,"290 Nam Cheong Street, Shek Kip Mei",114.1699628,22.33728954
+Kai Tak East Sports Centre,Basketball Court,WONG TAI SIN,"30 Luk Hop Street, San Po Kong",114.2005597,22.33595142
+Tai Kok Tsui Sports Centre,Basketball Court,YAU TSIM MONG,"5-7/F., Tai Kok Tsui Municipal Services Building, 63 Fuk Tsun Street, Tai Kok Tsui",114.1627908,22.3218829
+Lei Yue Mun Sports Centre,Basketball Court,KWUN TONG,"2/F to 5/F of Lei Yue Mun Municipal Services Building, Yau Tong, Kowloon",114.2386796,22.29206169
+Kwun Chung Sports Centre,Basketball Court,YAU TSIM MONG,"5/F - 7/F, 17 Bowring Street, Jordon",114.1682564,22.30443616
+Shun Lee Tsuen Sports Centre,Basketball Court,KWUN TONG,"Shun Lee Tsuen Road, Kwun Tong",114.2254369,22.32968768
+Ngau Tau Kok Road Sports Centre,Basketball Court,KWUN TONG,"3/F-4/F Ngau Tau Kok Municipal Services Building, 183 Ngau Tau Kok Road, Ngau Tau Kok",114.2163782,22.32148134
+The Jockey Club Tuen Mun Butterfly Beach Sports Centre,Basketball Court,TUEN MUN,"Wu Shan Road, Tuen Mun",113.9646999,22.37869116
+Tseung Kwan O Sports Centre,Basketball Court,SAI KUNG,"9 Wan Lung Road, Tseung Kwan O, Sai Kung",114.2596261,22.31710325
+Kowloon Bay Sports Centre,Basketball Court,KWUN TONG,"15 Kai Lok Street, Kowloon Bay",114.2112353,22.32686474
+Fung Shue Wo Sports Centre,Basketball Court,KWAI TSING,"10 Fung Shue Wo Road, Tsing Yi Estate, Phase II, Tsing Yi",114.1027114,22.35551446
+Chun Wah Road Sports Centre,Basketball Court,KWUN TONG,"Top Floor, Lok Nga Court Carpark, 50 Chun Wah Road, Ngau Tau Kok, Kwun Tong",114.2205134,22.32247364
+Chai Wan Park,Basketball Court,EASTERN,"Chai Wan Park, Tsui Wan Street, Chai Wan",114.2384869,22.26627749
+Kai Tak Avenue Park,Basketball Court,KOWLOON CITY,"16 Muk On Street, Kowloon City",114.2013549,22.32979782
+Lai Chi Kok Park,Basketball Court,SHAM SHUI PO,"1 Lai Wan Road, Lai Chi Kok",114.1369849,22.3394756
+Victoria Park,Basketball Court,WAN CHAI,"1 Hing Fat Street, Causeway Bay",114.1882274,22.28256382
+Tsing Yi Park,Basketball Court,KWAI TSING,"Tsing Luk Street, Tsing Yi",114.1058721,22.35616427
+Tai Ping Village Playground,Basketball Court,SAI KUNG,"Po Lo Che Road, Sai Kung",114.2621601,22.38060389
+Tsing Yi Northeast Park,Basketball Court,KWAI TSING,"10, Tam Kon Shan Road, Tsing Yi",114.0988126,22.36236049
+Ngau Chi Wan Park,Basketball Court,WONG TAI SIN,"71 Fung Shing Street, Ngau Chi Wan, Wong Tai Sin",114.2138022,22.33615123
+North District Park,Basketball Court,NORTH,"Jockey Club Road, Sheung Shui",114.1341113,22.49892247
+Quarry Bay Park,Basketball Court,EASTERN,"Near Hoi Tai Street, Quarry Bay",114.2155247,22.28840423
+Tin Shui Wai Park,Basketball Court,YUEN LONG,"6 Tin Shui Road, Tin Shui Wai, Yuen Long",114.0034542,22.45565875
+Central Kwai Chung Park,Basketball Court,KWAI TSING,"San Kwai Street, Kwai Chung",114.1329246,22.35719612
+Shing Mun Valley Park,Basketball Court,TSUEN WAN,"Shing Mun Road, Tsuen Wan",114.1250726,22.37474917
+Po Hong Park,Basketball Court,SAI KUNG,"Wan Lung Road, Tseung Kwan O",114.2576568,22.3187749
+Shek Kip Mei Park,Basketball Court,SHAM SHUI PO,"270 Nam Cheong Street, Sham Shui Po",114.170982,22.33858998
+Tsuen Wan Riviera Park,Basketball Court,TSUEN WAN,"2A Yi Hong Street, Tsuen Wan",114.1121541,22.36337508
+"Tung Lo Wan Playground,Sha Tin",Basketball Court,SHA TIN,"Chung Ling Road, Tai Wai",114.181115,22.3776107
+A Kung Kok Basketball Court,Basketball Court,SHA TIN,"Ah Kung Kok Fishermen Village, A Kung Kok Street, Sha Tin, NT",114.2155803,22.40189764
+Lower Cheung Sha Village Basketball Court,Basketball Court,ISLANDS,"Lower Cheung Sha Village, Lantau Island",113.9584514,22.23268937
+Tsing Sin Street Basketball Court,Basketball Court,TUEN MUN,"Tsing Hoi Circuit,Tuen Mun",113.9796808,22.38603293
+Mong Tseng Wai Basketball Court,Basketball Court,YUEN LONG,"Mong Tseng Wai, Ping Shan, Yuen Long",114.0034634,22.47718814
+Fung Shue Wo Resite Village Basketball Court,Basketball Court,KWAI TSING,"Fung Shue Wo Resite Village, Tsing Yu Street",114.1009472,22.35590738
+Ha Wan Tsuen Basketball Court,Basketball Court,YUEN LONG,"Ha Wan Tsuen, Lok Ma Chau, San Tin, Yuen Long",114.0742225,22.51595474
+San Uk Ling Basketball Court,Basketball Court,NORTH,"San Uk Ling Village, Lin Ma Hang Road, Ta Kwu Ling, N.T.",114.1334363,22.53506365
+"Yung Shue Wan Basketball Court, North Lamma",Basketball Court,ISLANDS,"Yung Shue Wan, Lamma",114.1145932,22.22487254
+Hang Hau Basketball Court,Basketball Court,SAI KUNG,"Hang Hau Village, Tseung Kwan O.",114.2664761,22.32109022
+Wing Ling Basketball Court,Basketball Court,NORTH,"Wing Ling Village, Lung Yeuk Tau, Fanling, N.T.",114.151022,22.5011945
+Sheung Shui Heung Basketball Court,Basketball Court,NORTH,"Sheung Shui Heung, N.T.",114.121949,22.51053818
+San Tong Tsuen Playground,Basketball Court,TAI PO,"San Tong Tsuen, Tai Po, N.T.",114.1358531,22.44861806
+Shuen Wan Joint Village Basketball Court,Basketball Court,TAI PO,"Shuen Wan Joint Village, Tai Po, N.T.",114.209388,22.46811128
+Pak Wo Road Basketball Court,Basketball Court,NORTH,"Chi Wa Lane, Fanling, N.T.",114.1329455,22.49148021
+Hoi Chu Road Playground,Basketball Court,TUEN MUN,Hoi Chu Road Tuen Mun,113.9747078,22.3835407
+Cheung Shue Tan Heung Shu Yan Basketball Court,Basketball Court,TAI PO,"Cheung Shue Tan Heung, Tai Po, N.T.",114.2003771,22.42650199
+Lei Yue Mun Basketball Court,Basketball Court,KWUN TONG,Lei Yue Mun Hoi Pong Road East,114.2372611,22.28809507
+Sung Wong Toi Playground,Basketball Court,KOWLOON CITY,"Olympic Avenue, Kowloon City",114.1901994,22.3264425
+"Tai O Recreation Ground, Lantau",Basketball Court,ISLANDS,"Shek Tsai Po, Tai O, Lantau",113.8591703,22.2548909
+Man Yee Playground,Basketball Court,SAI KUNG,"Man Nin Street, Sai Kung",114.2718852,22.38117372
+Cheung Sha Wan Road / Cheung Shun Street Playground,Basketball Court,SHAM SHUI PO,"Cheung Sha Wan Road / Cheung Shun Street, Sham Shui Po",114.1458795,22.336185
+Sun Yat Sen Memorial Park,Basketball Court,CENTRAL AND WESTERN,"Eastern Street North, Sai Ying Pun",114.1445399,22.28977558
+Sham Tsz Street Playground,Basketball Court,TSUEN WAN,"Sham Tsz Street, Sham Tseng, Tsuen Wan",114.0642901,22.36528413
+Ping Pak Lane Park,Basketball Court,YUEN LONG,"Ping Pak Lane, Ping Shan, Yuen Long",114.0061361,22.44024849
+Sheung Li Uk Garden,Basketball Court,SHAM SHUI PO,"Tai Po Road (Opposite North Kowloon Magistracy), Sham Shui Po",114.1621293,22.3356003
+Yin Kong Playground,Basketball Court,NORTH,"Yin Kong Village, Sheung Shui, N.T.",114.1121314,22.50458713
+Wo Hing Playground,Basketball Court,NORTH,"Lui Ming Road, Fanling, N.T.",114.1432677,22.48416354
+Ta Kwu Ling Chuk Yuen Village Playground,Basketball Court,NORTH,"Chuk Yuen Village, Lin Ma Hang Road, Ta Kwu Ling, N.T.",114.1559436,22.54543107
+Shek Wu Hui Playground,Basketball Court,NORTH,"Fu Hing Street, Fanling",114.1281085,22.50358948
+Sha Ling Playground,Basketball Court,NORTH,"Lo Wu Station Road, Sheung Shui, N.T.",114.1216584,22.52509143
+Lung Yeuk Tau San Wai Children's Playground,Basketball Court,NORTH,"San Wai Village, Lung Yeuk Tau, Fanling, N.T.",114.1476133,22.50721087
+Luk Keng Village Playground,Basketball Court,NORTH,"Luk Keng, N.T.",114.2160279,22.52243758
+Liu Pok Playground,Basketball Court,NORTH,"Liu Pok Village, Sheung Shui, N.T.",114.105928,22.52707465
+Ki Lun Tsuen Playground,Basketball Court,NORTH,Ki Lun Tsuen Playground,114.0942547,22.49037538
+Kan Tau Wai Playground,Basketball Court,NORTH,"Kan Tau Wai Village, Ping Che Road,Ta Kwu Ling, N.T.",114.1497055,22.53901709
+Ho Sheung Heung Playground,Basketball Court,NORTH,"Ho Sheung Heung, Sheung Shui, N.T.",114.1092983,22.51065709
+Fan Ling Wai Playground,Basketball Court,NORTH,"Fan Ling Wai, Fanling, N.T.",114.1361362,22.49719367
+Chow Tin Tsuen Children's Playground,Basketball Court,NORTH,"Chow Tin Village, Ping Che Road, Ta Kwu Ling, N.T.",114.1446054,22.53619958
+Shau Kei Wan Service Reservoir Playground,Basketball Court,EASTERN,"Yiu Hing Road, Shau Kei Wan",114.2177898,22.2824263
+Chui Ling Lane Playground,Basketball Court,SAI KUNG,"Choi Ming Street, Tseung Kwan O",114.2507453,22.30420823
+Sham Shui Po Park,Basketball Court,SHAM SHUI PO,"Lai Chi Kok Road, Sham Shui Po, Kowloon (inside Lai Kok Estate)",114.1566348,22.33086136
+To Kwa Wan Complex Playground,Basketball Court,KOWLOON CITY,"165 Ma Tau Wai Road, To Kwa Wan",114.1878354,22.31738685
+Kennedy Road Playground,Basketball Court,CENTRAL AND WESTERN,"Kennedy Road, Mid-Level",114.1566339,22.27652147
+Kennedy Town Service Reservoir Playground,Basketball Court,CENTRAL AND WESTERN,"Kennedy Town Service Reservoir, Kennedy Town",114.1273231,22.27915212
+Pokfulam Road Playground,Basketball Court,CENTRAL AND WESTERN,"Pokfulam Road, Kennedy Town",114.1311728,22.27769029
+Kennedy Town Playground,Basketball Court,CENTRAL AND WESTERN,Near Forbes Street Temporary Playground,114.1268421,22.28100958
+Blake Gardens,Basketball Court,CENTRAL AND WESTERN,"J/O Po Hing Fong & Kui In Fong, Sheung Wan",114.1481227,22.28432265
+Third Street Playground,Basketball Court,CENTRAL AND WESTERN,"Third Street, Sai Ying Pun",114.1382344,22.28573209
+Kennedy Town Temporary Recreation Ground,Basketball Court,CENTRAL AND WESTERN,Opposite at No. 33 Sai Ning Street,114.1206821,22.28187721
+"King George V Memorial Park, HK",Basketball Court,CENTRAL AND WESTERN,"Eastern Street, Sai Ying Pun",114.1441149,22.28565843
+Li Sing Street Playgroud,Basketball Court,CENTRAL AND WESTERN,"Opposite at No. 2 Li Sing Street, Sai Ying Pun",114.1454906,22.28699794
+Tsz Wan Shan Road Playground,Basketball Court,WONG TAI SIN,"Tsz Wan Shan Road, Tsz Wan Shan",114.1968323,22.35051552
+Sau Ming Road Park,Basketball Court,KWUN TONG,"20 Sau Ming Road, Kwun Tong",114.2302852,22.32146742
+Yau Tong Road Playground,Basketball Court,KWUN TONG,"Yau Tong Road, Yau Tong, Kowloon",114.2340348,22.30034085
+Sau Nga Road Playground,Basketball Court,KWUN TONG,"J/O Hiu Kwong Street & Sau Nga Road, Kwun Tong",114.2272546,22.32062764
+Ping Shek Playground,Basketball Court,KWUN TONG,"Choi Sek Lane, Kwun Tong",114.2118385,22.33236424
+Lok Wah Playground,Basketball Court,KWUN TONG,"Lok Wah South Estate, Ngau Tau Kok",114.2181349,22.32091468
+Kowloon Bay Playground,Basketball Court,KWUN TONG,"Kai Lok Street, Kowloon Bay",114.2106256,22.3262544
+Hong Ning Road Recreation Ground,Basketball Court,KWUN TONG,"Hong Ning Road, Kwun Tong",114.2234527,22.317506
+Hiu Ming Street Playground,Basketball Court,KWUN TONG,"Hiu Ming Street, Kwun Tong",114.2314691,22.3158509
+Kwun Tong Recreation Ground,Basketball Court,KWUN TONG,"6 Tsui Ping Road, Kwun Tong",114.2304609,22.31143076
+Tai Po Tau Playground,Basketball Court,TAI PO,Tai Po Tau Path,114.1592635,22.45356106
+Kwok Shui Road Park,Basketball Court,TSUEN WAN,"Kwok Shui Road, Tsuen Wan",114.1284295,22.37116961
+"Shek Pik Resettlers' Playground, Tsuen Wan",Basketball Court,TSUEN WAN,"Ham Tin Street, Tsuen Wan",114.1173319,22.36806663
+Sam Tung Uk Village Playground,Basketball Court,TSUEN WAN,"Sam Tung Uk Village, Tsuen Wan",114.1305636,22.38028655
+Sam Pei Square Playground,Basketball Court,TSUEN WAN,"Sam Pei Square, Tsuen Wan",114.1167305,22.36882497
+Pak Lam Road Garden,Basketball Court,TSUEN WAN,"Tin Liu Sun Tsuen, Ma Wan, Tsuen Wan, N.T",114.0591958,22.35244811
+Hoi On Road Playground (Basketball practice court),Basketball Court,TSUEN WAN,"Hoi On Road, Tsuen Wan",114.1047481,22.37281338
+Chai Wan Kok Playground,Basketball Court,TSUEN WAN,"198, Tsuen King Circuit, Tsuen Wan.",114.1042881,22.37601811
+Tsuen Wing Street Playground,Basketball Court,TSUEN WAN,"Tsuen Wing Street, Tsuen Wan",114.1210874,22.36804087
+Tin Sau Road Park,Basketball Court,YUEN LONG,"Tin Sau Road, Tin Shui Wai, Yuen Long",114.0016992,22.46600209
+Wai Man Road Playground,Basketball Court,SAI KUNG,"Wai Man Road, Sai Kung",114.2745907,22.384219
+Cheung Sha Wan Playground,Basketball Court,SHAM SHUI PO,"Cheung Sha Wan Road,Sham Shui Po, Kowloon",114.1549627,22.33489782
+Man Tung Road Park,Basketball Court,ISLANDS,"55 Man Tung Raod, Tung Chung, Lantau Island",113.9408259,22.29211862
+Tung Chau Street Park,Basketball Court,SHAM SHUI PO,"Tung Chau Street, Sham Shui Po",114.1602862,22.32544072
+Tin Chiu Street Playground,Basketball Court,EASTERN,"Tin Chiu Street, North Point",114.2026582,22.29260422
+Choi Hung Road Playground,Basketball Court,WONG TAI SIN,"150 Choi Hung Road, San Po Kong",114.1958617,22.33728857
+Maple Street Playground,Basketball Court,SHAM SHUI PO,"J/O Cheung Sha Wan Road and Maple Street, Sham Shui Po",114.1653721,22.32752722
+Anchor Street Playground,Basketball Court,YAU TSIM MONG,"55 Anchor Street, Mongkok",114.1644507,22.31957121
+"King George V Memorial Park,KLN",Basketball Court,YAU TSIM MONG,"J/O Canton Road, Jordan Road",114.1678293,22.30519471
+Macpherson Playground,Basketball Court,YAU TSIM MONG,"59 Sai Yee Street, Mongkok",114.1722214,22.31834345
+Sycamore Playground,Basketball Court,YAU TSIM MONG,"12 Willow Street, Mongkok",114.1629555,22.32470046
+Tsang Tai UK Recreation Ground,Basketball Court,SHA TIN,"Sha Kok Street, Sha Tin",114.1897204,22.37429909
+Kwai Shing Circuit Playground,Basketball Court,KWAI TSING,"Kwai Shing Circuit, Kwai Chung, New Territories",114.1281248,22.36224283
+Wang Toi Shan Playground,Basketball Court,YUEN LONG,"Wang Toi Shan, Fan Kam Road, Pat Heung, Yuen Long",114.0948875,22.44147834
+Jordan Valley Playground,Basketball Court,KWUN TONG,"Choi Ha Road, Ngau Tau Kok, Kowloon",114.2187466,22.32485638
+Peace Avenue Playground,Basketball Court,KOWLOON CITY,Peace Avenue,114.1738946,22.31874084
+Po On Road Playground,Basketball Court,SHAM SHUI PO,"Along Po On Road between Fat Tseung Street & Cheung Fat Street, Sham Shui Po",114.1579159,22.33936561
+Muk Lun Street Playground,Basketball Court,WONG TAI SIN,"7 Muk Lun Street, Wong Tai Sin",114.1963553,22.34114998
+Chung Sing Path Playground,Basketball Court,YUEN LONG,"Chung Sing Path, Yuen Long",114.0261187,22.44356087
+Fung Kwan Street Garden,Basketball Court,YUEN LONG,"Fung Kwan Street, Yuen Long",114.0341451,22.4423906
+Kin Yip Street Playground,Basketball Court,YUEN LONG,"Kin Yip Street, Yuen Long",114.0316209,22.44280917
+Kwai Yi Road Playground,Basketball Court,KWAI TSING,"Kwai Yi Road, Kwai Chung, New Territories",114.1279399,22.3552143
+Lai King Hill Road Playground,Basketball Court,KWAI TSING,"Lai King Hill Road, Kwai Chung, New Territories",114.1275695,22.34553794
+Peng Chau Waterfront Playground,Basketball Court,ISLANDS,Peng Chau Lo Peng Street,114.0371765,22.28517
+Tai Loong Street Playground,Basketball Court,KWAI TSING,"Tai Loong Street, Kwai Chung, New Territories",114.137623,22.36614028
+Tin Pak Road Park,Basketball Court,YUEN LONG,"Tin Pak Road, Tin Shui Wai, Yuen Long",114.0077104,22.45737543
+Town Park South Playground,Basketball Court,YUEN LONG,"Town Park Road South, Yuen Long",114.018175,22.43941823
+Tsing Hoi Playground,Basketball Court,TUEN MUN,"Tsing Hoi Circuit,Tuen Mun",113.9785437,22.38950918
+Kowloon Tsai Park,Basketball Court,KOWLOON CITY,13 Inverness Road,114.1834411,22.33247264
+Wu Shan Recreation Playground,Basketball Court,TUEN MUN,Tuen Mun Wu Shan Road,113.9656152,22.37957103
+Kwong Lee Road Playground,Basketball Court,SHAM SHUI PO,"Kwong Lee Road, Sham Shui Po",114.1599738,22.33998895
+Shek Kip Mei Central Playground,Basketball Court,SHAM SHUI PO,"Wai Chi Street, Sham Shui Po",114.1661209,22.33439774
+Shun Ning Road Recreation Ground,Basketball Court,SHAM SHUI PO,"J/O Shun Ning Road & Pratas Street, Sham Shui Po",114.1603237,22.33645803
+Tai Hang Tung Estate Playground No.1,Basketball Court,SHAM SHUI PO,"Tong Yam Street, Sham Shui Po",114.1712833,22.32969487
+Tsing Yi Four Village Playground,Basketball Court,KWAI TSING,"Tsing Sum Street, Tsing Yi",114.1012137,22.353099
+Shek Mun Playground,Basketball Court,SHA TIN,"On Ping Street, Shek Mun, Sha Tin",114.2072746,22.39169495
+Ping Long Playground,Basketball Court,TAI PO,"Ping Long Village, Lam Kam Road, Tai Po, N.T.",114.1316839,22.44422363
+Sha Shan Tsuen Children's Playground,Basketball Court,TAI PO,"She Shan Tsuen, Lam Kam Road, Tai Po, N.T.",114.1450818,22.45071791
+Ting Kok Village Children's Playground,Basketball Court,TAI PO,"Ting Kok Village, Tai Po, N.T.",114.2194382,22.47326893
+Tong Min Tsuen Playground,Basketball Court,TAI PO,"Tong Min Tsuen, Tai Po, N.T.",114.13779,22.45279061
+Tsuen King Circuit Garden (Basketball practice court),Basketball Court,TSUEN WAN,"No. 38, Mei Wan Street, Tsuen Wan, N.T.",114.1108987,22.37795257
+Fuk Hang Playground,Basketball Court,TUEN MUN,"Fuk Hang Tsuen Road, Tuen Mun",113.9850302,22.42152999
+Hung Cheung Road Playground,Basketball Court,TUEN MUN,"Hung Cheung Road, Tuen Mun",113.9689603,22.39263885
+Wah Fat Playground,Basketball Court,TUEN MUN,"near Kam Fai Garden, Wah Fat Street, Tuen Mun",113.9820708,22.38380801
+Kwai Fong Street Playground,Basketball Court,WAN CHAI,"Kwai Fong Street, Happy Valley",114.1865922,22.2668786
+Hang Tau Tsuen Playground,Basketball Court,YUEN LONG,"Hang Tau Tsuen, Ping Shan, Yuen Long",114.0076029,22.44511472
+Kam Tin Po Tei Playground,Basketball Court,YUEN LONG,"Po Tei Road, Kam Tin, Yuen Long",114.0672391,22.43918536
+Ping Ha Road Garden,Basketball Court,YUEN LONG,"Law Uk Tsuen, Ping Ha Road, Ha Tsuen, Yuen Long",113.9944484,22.45092231
+Sik Kong Tsuen Playground,Basketball Court,YUEN LONG,"San Sik Road, Sik Kong Tsuen, Ha Tsuen, Yuen Long",113.9928789,22.44982965
+Tong Yan San Tsuen Playground,Basketball Court,YUEN LONG,"Castle Peak Road, Ping Shan, Yuen Long",114.0105381,22.44146406
+Yuen Long Children's Playground,Basketball Court,YUEN LONG,"Hong Lok Road, Yuen Long",114.0269541,22.44367905
+On Lok Tsuen Playground,Basketball Court,NORTH,"On Lok Tsuen, Fanling",114.1433851,22.49719805
+Ma On Shan Recreation Ground,Basketball Court,SHA TIN,"1 Hang Hong Street, Ma On Shan",114.227974,22.41944135
+San Hui Playground,Basketball Court,TUEN MUN,"Heung Sze Wui Road, Area 10, Tuen Mun",113.9762917,22.40039715
+Fa Hui Park,Basketball Court,SHAM SHUI PO,"101 Boundary Street, Sham Shui Po",114.1744671,22.32780756
+King Wan Street Playground,Basketball Court,KOWLOON CITY,"King Wan Street, Kowloon City",114.1925142,22.31593791
+Shui Pin Tsuen Playground,Basketball Court,YUEN LONG,"Yuen Long Tai Yuk Road, Yuen Long",114.0216893,22.44408225
+Tung Tau Industrial Area Playground,Basketball Court,YUEN LONG,"Keung Yip Street, Tung Tau Industrial Area, Yuen Long",114.0303043,22.44957628
+Aldrich Bay Promenade,Basketball Court,EASTERN,"Oi Lai Street, Shau Kei Wan",114.2298357,22.28267296
+Carpenter Road Park,Basketball Court,KOWLOON CITY,"Junction Road, Kowloon",114.1907075,22.33115733
+Ho Man Tin Park,Basketball Court,KOWLOON CITY,1 Chung Yee Street,114.1805819,22.312302
+Junction Road Park,Basketball Court,KOWLOON CITY,195 Junction Road,114.1838734,22.33915886
+Tokwawan Recreation Ground,Basketball Court,KOWLOON CITY,66 Ha Heung Road,114.1906161,22.31925412
+Morse Park (Park No. 3),Basketball Court,WONG TAI SIN,"40 Fung Mo Street, Wong Tai Sin",114.1905034,22.33855068
+Shek Kip Mei Service Reservoir Playground,Basketball Court,SHAM SHUI PO,"Lung Cheung Road, Sham Shui Po",114.1663476,22.34105239
+To Yuen Street Playground,Basketball Court,SHAM SHUI PO,"To Yuen Street, Sham Shui Po",114.1751174,22.33532101
+"Sha Lo Wan Playground, Lantau",Basketball Court,ISLANDS,"Sha Lo Wan, Lantau Island",113.9023721,22.28549113
+Cheung Tat Road Sitting-out Area,Basketball Court,KWAI TSING,"Cheung Tat Road, Tsing Yi",114.1097665,22.34960794
+Kau Wah Keng Village Playground,Basketball Court,KWAI TSING,"Kau Wah Keng Village, Kwai Chung, New Territories",114.1353385,22.34626437
+Kwai Hop Street Playground,Basketball Court,KWAI TSING,"Kwai Hop Street, Kwai Chung, New Territories",114.129252,22.36525756
+King's Park High Level Service Reservoir Playground,Basketball Court,KOWLOON CITY,Chung Hau Street,114.1811641,22.31027913
+King's Park Recreation Ground,Basketball Court,YAU TSIM MONG,23 King's Park Rise,114.1737395,22.31072166
+Shek Pai Street Park,Basketball Court,KWAI TSING,"Shek Pai Street, Kwai Chung, New Territories",114.1370926,22.3636703
+Sycamore Street Playground,Basketball Court,YAU TSIM MONG,"64 Sycamore Street, Tai Kok Tsui",114.162042,22.32581656
+Tai Lin Pai Road Playground,Basketball Court,KWAI TSING,"Tai Lin Pai Road, Kwai Chung",114.13369,22.36217306
+Tung On Street Rest Garden,Basketball Court,YAU TSIM MONG,"NO. 35-41 Tung On Street, Kowloon",114.1674085,22.31432734
+Arthur Street Temporary Playground,Basketball Court,YAU TSIM MONG,"J/O Public Square Street,Arthur Street, Kowloon.",114.1706911,22.31041453
+Aberdeen Promenade,Basketball Court,SOUTHERN,"Aberdeen Praya Road, Aberdeen",114.1530583,22.247659
+Factory Street Playground,Basketball Court,EASTERN,"Factory Street, Shau Kei Wan",114.2301148,22.27673071
+Basel Road Playground,Basketball Court,EASTERN,"Basel Road, Shau Kei Wan",114.2317255,22.28156608
+Braemar Hill Road Playground,Basketball Court,EASTERN,"Braemar Hill Road, North Point",114.1994836,22.28404366
+Healthy Village Playground,Basketball Court,EASTERN,"Pak Fuk Road, North Point",114.2058116,22.29070726
+Java Road Playground,Basketball Court,EASTERN,"Java Road, North Point",114.2094506,22.29076075
+Lockhart Road Playground,Basketball Court,WAN CHAI,"Lockhart Road near Arsenal Street, Wan Chai",114.1693632,22.2783639
+Hennessy Road Playground,Basketball Court,WAN CHAI,"Hennessy Road, Wan Chai",114.1781387,22.27787912
+Hoi Sham Park,Basketball Court,KOWLOON CITY,Yuk Yat Street,114.1917434,22.31507376
+Kam Shing Road Recreation Ground,Basketball Court,KOWLOON CITY,Kam Shing Road,114.1811563,22.33928087
+Kau Pui Lung Road Playground,Basketball Court,KOWLOON CITY,Kau Pui Lung Road,114.1851243,22.31758474
+Kent Road Garden,Basketball Court,KOWLOON CITY,Kent Road,114.1753989,22.33924028
+Lung Cheung Road Playground,Basketball Court,KOWLOON CITY,Beacon Hill Road,114.1778646,22.34421613
+Ma Tau Wai Road Playground,Basketball Court,KOWLOON CITY,Ma Tau Wai Road,114.1871774,22.32197981
+Oxford Road Playground,Basketball Court,KOWLOON CITY,Oxford Road,114.1809705,22.32825002
+Tai Wan Road Playground,Basketball Court,KOWLOON CITY,Tai Wan Road,114.1880877,22.30745222
+Tokwawan Complex Playground,Basketball Court,KOWLOON CITY,165 Ma Tau Wai Road,114.1878711,22.31756651
+Tsing Chau Street Playground,Basketball Court,KOWLOON CITY,Tsing Chau Street,114.1862012,22.31019765
+Tai Wan Shan Park,Basketball Court,KOWLOON CITY,Wan Hoi Road,114.19281,22.30604305
+Pui Ching Road Playground,Basketball Court,KOWLOON CITY,Pui Ching Road/Man Fuk Road,114.1764182,22.31838867
+Rutland Quadrant Children's Playground,Basketball Court,KOWLOON CITY,Rutland Quadrant,114.178146,22.33341556
+Wuhu Street Temporary Playground,Basketball Court,KOWLOON CITY,Wuhu Street,114.1840426,22.30864991
+Tsun Yip Street Playground,Basketball Court,KWUN TONG,"Tsun Yip Street, Kwun Tong",114.2219212,22.31189663
+On Tak Road Playground,Basketball Court,KWUN TONG,"On Tak Road, Ngau Tau Kok",114.2169506,22.32035238
+Tsz Wan Shan Estate Central Playground,Basketball Court,WONG TAI SIN,"1 Wan Wah Street, Wong Tai Sin",114.2004378,22.34965533
+Lok Wah Street Playground,Basketball Court,WONG TAI SIN,"Lok Wan Street, Tsz Wan Shan",114.2043537,22.34788201
+Tong Mi Road Children's Playground,Basketball Court,YAU TSIM MONG,"170 Tong Mi Road, Mongkok",114.1654007,22.32292072
+Hong Tat Path Garden,Basketball Court,YAU TSIM MONG,Science Museum Road,114.1792093,22.30085573
+Tai Po Old Market Playground,Basketball Court,TAI PO,"Junction of Tai Wo Road/Ting Kok, Tai Po",114.1660128,22.45210324
+Cloud View Road S/R Playground,Basketball Court,EASTERN,"Cloud View Road, North Point",114.1951947,22.28508273
+North Point S/R Playground,Basketball Court,EASTERN,"Tin Hau Temple Road, North Point",114.200833,22.2879447
+Mui Wo Playground,Basketball Court,ISLANDS,"Ngan Shu Street, Mui Wo, Lantau Islands",113.995577,22.26654208
+Sheung Tsuen Park,Basketball Court,YUEN LONG,"Sheung Tsuen, Shek Kong, Yuen Long",114.1024864,22.43174086
+Ngau Pei Sha Street Playground,Basketball Court,SHA TIN,"Ngau Pei Sha Street, Sha Tin",114.2063161,22.3825752
+Shek Pai Tau Playground,Basketball Court,TUEN MUN,"Ho Tin Street, Tuen Mun",113.9696533,22.39749903
+Tin Ha Road Playground,Basketball Court,TUEN MUN,"Tin Ha Road, Tuen Mun",113.9926836,22.43073188
+Southorn Playground,Basketball Court,WAN CHAI,"Luard Road, Wan Chai",114.1724381,22.27710965
